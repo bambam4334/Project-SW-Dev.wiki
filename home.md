@@ -1,4 +1,4 @@
-# Welcome to Read like a book
+# Welcome to Read Like A Book
 
 ![Alt Text](https://media3.giphy.com/media/NFA61GS9qKZ68/giphy.gif?cid=790b7611f4ec7cb8da01be72fb39f0ac5339c44377b80a5a&rid=giphy.gif&ct=g ) 
 ### Our Members
