@@ -18,7 +18,7 @@
 |<img src="https://i.pcmag.com/imagery/reviews/07koiYlrzusMasUtb8S1jz8-14..v1580335304.png" data-canonical-src="https://i.pcmag.com/imagery/reviews/07koiYlrzusMasUtb8S1jz8-14..v1580335304.png" width="250" height="90"/>    | 1. ใช้งานได้ง่ายสามารถเห็น UI ได้ชัดเจน<BR><BR>2. เพิ่ม subtask ไปในงานได้เหมาะกับการประสานงานกับผู้อื่น| 1. ในแพคเกจฟรีไม่เหมาะกับองค์กรขนาดใหญ่จะจำกัดการใช้งานเพียง 15 คนต่อ 1  บอร์ดงาน<BR><BR>2. ในฟังก์ชัน to do list จะไม่สามารถ จัดการความสำคัญเองได้|
 
 
-## เครื่องมือที่พวกเราเลือกก็คือ
+## เครื่องมือที่พวกเราเลือกก็คือ Asana
 # 
 
 
