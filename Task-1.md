@@ -11,7 +11,7 @@
 - __[Asana](https://asana.com/?noredirect)__ - เป็นเครื่องมือที่จะเพิ่มประสิทธิภาพการจัดการและการติดตามโครงการ
 โดยช่วยลดความซับซ้อนและลดเวลาในการทำงาน
 ## จุดเด่นและด้อยของเครื่องมือ
-| tools | จุดเด่น | จุดด้อย |
+| เครื่องมือ | จุดเด่น | จุดด้อย |
 | ------ | ----- |------- |
 | <img src="https://www.cloudsavvyit.com/p/uploads/2019/12/28dd52c1.png?height=200p&trim=2,2,2,2" data-canonical-src="https://www.atsistemas.com/dam/jcr:b49fad0e-b640-4fc7-9d26-dfa1f447b94e/jira-blog-1375X760.png" width="250" height="90"/>|1 |  |
 | <img src="https://sm.pcmag.com/pcmag_au/review/t/trello/trello_rvna.jpg" data-canonical-src="https://sm.pcmag.com/pcmag_au/review/t/trello/trello_rvna.jpg" width="250" height="90" /> | 2|  |
