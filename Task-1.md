@@ -6,10 +6,8 @@
 
 ## Trello 
 - __[Trello](https://trello.com/home)__  เป็นเครื่องมือ
-
 ## Asana
 - __[Asana](https://asana.com/?noredirect)__ - เป็นเครื่องมือ
-
 ## จุดเด่นและด่อยของเครื่องมือ
 | tools | จุดเด่น | จุดด่อย |
 | ------ | ----- |------- |
@@ -17,7 +15,8 @@
 | <img src="https://sm.pcmag.com/pcmag_au/review/t/trello/trello_rvna.jpg" data-canonical-src="https://sm.pcmag.com/pcmag_au/review/t/trello/trello_rvna.jpg" width="250" height="90" /> | |  |
 |<img src="https://i.pcmag.com/imagery/reviews/07koiYlrzusMasUtb8S1jz8-14..v1580335304.png" data-canonical-src="https://i.pcmag.com/imagery/reviews/07koiYlrzusMasUtb8S1jz8-14..v1580335304.png" width="250" height="90"/>    | |  |
 
-### เพราะฉะนั้น...
-## พวกเรา...
-# จึงเลือกกกกกก
+
+## เครื่องมือที่พวกเราเลือกก็คือ
+# 
+
 
