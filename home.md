@@ -1,4 +1,6 @@
 # Welcome to Read like a book
+
+![Alt Text](https://media3.giphy.com/media/NFA61GS9qKZ68/giphy.gif?cid=790b7611f4ec7cb8da01be72fb39f0ac5339c44377b80a5a&rid=giphy.gif&ct=g ) 
 ### Our Members
 1. นายธิติวุธ สุขอารมย์ 62070093
 2. นายธีรภัทร อักษรสารสิทธิ์ 62070095
