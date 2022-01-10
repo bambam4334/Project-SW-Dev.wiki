@@ -1,8 +1,6 @@
-# Welcome to Read like a book
 
 
-
-## Collaboration Tools for Software Development
+# Collaboration Tools for Software Development
 ### Jira
 - __[Jira](https://jira.atlassian.com/)__  เป็นเครื่องมือที่ช่วยให้คนในทีมเห็นภาพรวมของงานไปในทิศทางเดียวกัน 
 โดยการจำลองกระดานว่าในโปรเจคมีงานอะไรยังไม่ได้ทำกำลังทำ และ ทำเสร็จแล้ว
