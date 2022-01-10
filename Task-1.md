@@ -13,9 +13,9 @@
 ## จุดเด่นและด่อยของเครื่องมือ
 | tools | จุดเด่น | จุดด้อย |
 | ------ | ----- |------- |
-| <img src="https://www.atsistemas.com/dam/jcr:b49fad0e-b640-4fc7-9d26-dfa1f447b94e/jira-blog-1375X760.png" data-canonical-src="https://www.atsistemas.com/dam/jcr:b49fad0e-b640-4fc7-9d26-dfa1f447b94e/jira-blog-1375X760.png" width="250" height="90"/>| |  |
-| <img src="https://sm.pcmag.com/pcmag_au/review/t/trello/trello_rvna.jpg" data-canonical-src="https://sm.pcmag.com/pcmag_au/review/t/trello/trello_rvna.jpg" width="250" height="90" /> | |  |
-|<img src="https://i.pcmag.com/imagery/reviews/07koiYlrzusMasUtb8S1jz8-14..v1580335304.png" data-canonical-src="https://i.pcmag.com/imagery/reviews/07koiYlrzusMasUtb8S1jz8-14..v1580335304.png" width="250" height="90"/>    | |  |
+| <img src="https://www.atsistemas.com/dam/jcr:b49fad0e-b640-4fc7-9d26-dfa1f447b94e/jira-blog-1375X760.png" data-canonical-src="https://www.atsistemas.com/dam/jcr:b49fad0e-b640-4fc7-9d26-dfa1f447b94e/jira-blog-1375X760.png" width="250" height="90"/>|1 |  |
+| <img src="https://sm.pcmag.com/pcmag_au/review/t/trello/trello_rvna.jpg" data-canonical-src="https://sm.pcmag.com/pcmag_au/review/t/trello/trello_rvna.jpg" width="250" height="90" /> | 2|  |
+|<img src="https://i.pcmag.com/imagery/reviews/07koiYlrzusMasUtb8S1jz8-14..v1580335304.png" data-canonical-src="https://i.pcmag.com/imagery/reviews/07koiYlrzusMasUtb8S1jz8-14..v1580335304.png" width="250" height="90"/>    | 3|  |
 
 
 ## เครื่องมือที่พวกเราเลือกก็คือ
