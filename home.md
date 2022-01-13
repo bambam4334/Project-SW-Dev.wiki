@@ -10,7 +10,7 @@
 6. นางสาวสุภิญญา เครือสุคนธ์ 62070207<BR>
 
 ## Table of Contents
-*   __[Task 1](https://github.com/bambam4334/Project-SW-Dev/wiki/Collaboration-Tools-for-Software-Development)__
+*   __[Task 1](https://github.com/bambam4334/Project-SW-Dev/wiki/Task-1)__
 
 
 
