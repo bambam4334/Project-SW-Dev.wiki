@@ -5,11 +5,11 @@
 | Picture | Members  |
 | ------------- | ------------- |
 |  <img src="https://i.ibb.co/7vLJgfW/1.jpg" width="150" height="150">  | นายธิติวุธ สุขอารมย์ 62070093  |
-| Content Cell  | นายธีรภัทร อักษรสารสิทธิ์ 62070095   |
-| Content Cell  | นายภูวเดช พงษ์วุฒิเศรษฐ 62070153   |
-| Content Cell  | นางสาวศุภิสราพร มงคลนำ 62070189 |
-| Content Cell  | นางสาวสุปวีณ์ ผาสุกสมหวัง 62070205  |
-| Content Cell  | นางสาวสุภิญญา เครือสุคนธ์ 62070207 |
+| <img src="https://i.ibb.co/7vLJgfW/1.jpg" width="150" height="150">   | นายธีรภัทร อักษรสารสิทธิ์ 62070095   |
+| <img src="https://i.ibb.co/7vLJgfW/1.jpg" width="150" height="150">   | นายภูวเดช พงษ์วุฒิเศรษฐ 62070153   |
+| <img src="https://i.ibb.co/7vLJgfW/1.jpg" width="150" height="150">   | นางสาวศุภิสราพร มงคลนำ 62070189 |
+| <img src="https://i.ibb.co/7vLJgfW/1.jpg" width="150" height="150">   | นางสาวสุปวีณ์ ผาสุกสมหวัง 62070205  |
+| <img src="https://i.ibb.co/7vLJgfW/1.jpg" width="150" height="150">   | นางสาวสุภิญญา เครือสุคนธ์ 62070207 |
 
 
 
