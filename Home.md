@@ -15,6 +15,7 @@
 
 ## Table of Contents
 *   __[Task 1](https://github.com/bambam4334/Project-SW-Dev/wiki/Task-1)__
+*   __[Task 2](https://github.com/bambam4334/Project-SW-Dev/wiki/Task-2)__
 
 
 
