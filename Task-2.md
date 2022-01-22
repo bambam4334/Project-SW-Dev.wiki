@@ -13,7 +13,7 @@
 <img src="https://i.ibb.co/C2qGMry/1.jpg" data-canonical-src="https://i.ibb.co/C2qGMry/1.jpg" width="800" height="400"/>
 <img src="hhttps://i.ibb.co/k0fG1Wx/2.jpg" data-canonical-src="https://i.ibb.co/k0fG1Wx/2.jpg" width="800" height="400"/>
 
-### Acceptance test
+### Acceptance Test
 
 | Case No.  | Case Name | Case description  | input(String()) | Expected result | Test Result |
 | ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- |
@@ -36,7 +36,7 @@
 <img src="https://i.ibb.co/xs7vLzd/4.jpg" data-canonical-src="https://i.ibb.co/xs7vLzd/4.jpg" width="800" height="400"/>
 
 
-### Acceptance test
+### Acceptance Test
 | Case No.  | Case Name | Case description  | click("เพิ่มในตะกร้า") |  Expected result | Test Result  |
 | ------------- | ------------- |  ------------- | ------------ |  ---------- | ------- |
 | 1 | Add to Cart Success | Add to Cart Success | นำหนังสือเข้ารถเข็นสำเร็จ | จำนวนเลขขึ้นข้างปุ่มตะกร้า | แสดงข้อความว่าเพิ่มสินค้าในตะกร้าสำเร็จ | Show Book Info Page - "Add to cart Success" |
@@ -52,7 +52,7 @@
 
 ### Technical
 
-### Acceptance test
+### Acceptance Test
  
 | Case No. | Case name | Case description | input(int(length=13)) | input(int(length=3)) | input(String()) | input(String(length=5)) | Expected result | Test Result
 |  :---:  | :---  | :---  | :---  | :---  | :---  | :---:  | :---  | :---  |
@@ -76,7 +76,7 @@
 <img src="https://i.ibb.co/YWK6Wcs/5.jpg" data-canonical-src="https://i.ibb.co/YWK6Wcs/5.jpg" width="800" height="400"/>
 <img src="https://i.ibb.co/M6X1Xs7/6.jpg" data-canonical-src="https://i.ibb.co/M6X1Xs7/6.jpg" width="800" height="400"/>
 
-### Acceptance test
+### Acceptance Test
 | Case No.  | Case Name | Case description  | input(String()) | Expected result | Test result  |
 | ------------- | ------------- |  ------------- | ------------ | ---------| -----------|
 | 1 | Search Book Name Success  |  ค้นหาชื่อหนังสือที่ต้องการเจอ | ดาบพิฆาตอสูร | แสดงผลหนังสือที่ต้องการหา    |    Show MyShelf Page |
@@ -95,7 +95,7 @@
 <img src="https://i.ibb.co/kH67hyM/7.jpg" data-canonical-src="https://i.ibb.co/kH67hyM/7.jpg" width="800" height="400"/>
 <img src="https://i.ibb.co/vxphRKx/8.jpg" data-canonical-src="https://i.ibb.co/vxphRKx/8.jpg" width="800" height="400"/>
 
-### Acceptance test
+### Acceptance Test
 
 | Case No.  | Case Name | Case description  | input(String()) | Expected result | Test result  |
 | ------------- | ------------- |  ------------- | ------------ | ---------| -----------|
@@ -116,7 +116,7 @@
 <img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
 <img src="https://i.ibb.co/zGP7y2G/10.jpg" data-canonical-src="https://i.ibb.co/zGP7y2G/10.jpg" width="800" height="400"/>
 
-### Acceptance test
+### Acceptance Test
 
 
 
