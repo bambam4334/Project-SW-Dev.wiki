@@ -93,6 +93,12 @@
 
 ### Acceptance test
 
+| Case No.  | Case Name | Case description  | input(String()) | Expected result | Test result  |
+| ------------- | ------------- |  ------------- | ------------ | ---------| -----------|
+| 1 | xxxxxx  |  xxxxx | x | x    |  x|
+| 2 | xxxxx   | x | x |  x | x   |
+| 3 | xxxxx   | x | x |  x | x   |
+
 ------------------------------
 ## Book Page
 
