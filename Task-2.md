@@ -31,7 +31,10 @@
 ### Technical
 
 ### Acceptance test
-
+| Case No.  | Case Name | Case description  | input(String()) | Expected result | Test Result |
+| ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- |
+| 1 |  | ค้นหาชื่อหนังสือที่ต้องการเจอ | บทเรียนรักเส้นทางหัวใจ | แสดงผลหนังสือที่ต้องการหา | Show Main |
+| 2 | Search Book Name Failed  | หาชื่อหนังสือไม่เจอ | บทเลียนักเส้นมางกัวใต | แสดงข้อความว่าไม่พบหนังสือที่ต้องการ | Show Main - "Can't find this book"|
 ------------------------------
 ## Payment Page
 
