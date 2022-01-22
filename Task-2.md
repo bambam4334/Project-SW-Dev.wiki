@@ -3,7 +3,7 @@
 # UI Flow
 
 # Acceptance Tests
-| First Header  | Second Header |
+| Case No. | Case name |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| 1  | Payment Success  |
+| 2  | Payment Failed|
