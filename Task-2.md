@@ -10,8 +10,27 @@
 <img src="https://i.ibb.co/rtm8hZw/1.png" data-canonical-src="https://i.ibb.co/rtm8hZw/1.png" width="800" height="400"/>
 
 ### Technical
+##### Frontend
 <img src="https://i.ibb.co/C2qGMry/1.jpg" data-canonical-src="https://i.ibb.co/C2qGMry/1.jpg" width="800" height="400"/>
+
+- __UI Design__ - Vue.js
+- __Coding__ - Vue.js
+- __Test API__
+	- GetBookIntroByNew : แสดงข้อมูลเบื้องต้นหนังสือทั้งหมดที่เข้ามาใหม่
+	- GetBookIntroByRecommend : แสดงข้อมูลเบื้องต้นหนังสือทั้งหมดที่แนะนำ
+	- GetBookIntroByCategory : แสดงข้อมูลเบื้องต้นหนังสือทั้งหมดตามหมวดหมู่ที่เลือก
+- __System Testing__
+- __Deploy__ - Heroku
+
+##### Backend
 <img src="hhttps://i.ibb.co/k0fG1Wx/2.jpg" data-canonical-src="https://i.ibb.co/k0fG1Wx/2.jpg" width="800" height="400"/>
+
+- __Path Connector__ - Node.js
+- __Test API__ - POSTMAN
+- __Deploy__ - Heroku
+
+##### Database
+- __Used Attributes__ - Book
 
 ### Acceptance Test
 
@@ -32,9 +51,25 @@
 <img src="https://i.ibb.co/5Y3FKDc/2.png" data-canonical-src="https://i.ibb.co/5Y3FKDc/2.png" width="800" height="400"/>
 
 ### Technical
+##### Frontend
 <img src="https://i.ibb.co/KKWHPNC/3.jpg" data-canonical-src="https://i.ibb.co/KKWHPNC/3.jpg" width="800" height="400"/>
+
+- __UI Design__ - Vue.js
+- __Coding__ - Vue.js
+- __Test API__
+	- GetBookByName : แสดงข้อมูลหนังสือตามชื่อที่เลือก
+- __System Testing__
+- __Deploy - Heroku__
+
+##### Backend
 <img src="https://i.ibb.co/xs7vLzd/4.jpg" data-canonical-src="https://i.ibb.co/xs7vLzd/4.jpg" width="800" height="400"/>
 
+- __Path Connector__ - Node.js
+- __Test API__ - POSTMAN
+- __Deploy__ - Heroku
+
+##### Database
+- __Used Attributes__ - Book
 
 ### Acceptance Test
 | Case No.  | Case Name | Case description  | click("เพิ่มในตะกร้า") |  Expected result | Test Result  |
@@ -51,6 +86,22 @@
  <img src="https://i.ibb.co/HzvT38H/3.png" data-canonical-src="https://i.ibb.co/HzvT38H/3.png" width="800" height="400"/>
 
 ### Technical
+##### Frontend
+- __UI Design__ - Vue.js
+- __Coding__ - Vue.js
+- __Test API__
+	- GetCart : แสดงข้อมูลหนังสือทั้งหมดที่เก็บไว้ในรถเข็น
+	- BuyBook : ยืนยันการซื้อหนังสือที่เลือก
+- __System Testing__
+- __Deploy - Heroku__
+
+##### Backend
+- __Path Connector__ - Node.js
+- __Test API__ - POSTMAN
+- __Deploy__ - Heroku
+
+##### Database
+- __Used Attributes__ - MyCart
 
 ### Acceptance Test
  
@@ -73,8 +124,25 @@
 <img src="https://i.ibb.co/p3cBCd8/4.png" data-canonical-src="https://i.ibb.co/p3cBCd8/4.png" width="800" height="400"/>
 
 ### Technical
+##### Frontend
 <img src="https://i.ibb.co/YWK6Wcs/5.jpg" data-canonical-src="https://i.ibb.co/YWK6Wcs/5.jpg" width="800" height="400"/>
+
+- __UI Design__ - Vue.js
+- __Coding__ - Vue.js
+- __Test API__
+	- GetBookshelf : แสดงข้อมูลหนังสือที่ซื้อแล้วทั้งหมด
+- __System Testing__
+- __Deploy__ - Heroku
+
+##### Backend
 <img src="https://i.ibb.co/M6X1Xs7/6.jpg" data-canonical-src="https://i.ibb.co/M6X1Xs7/6.jpg" width="800" height="400"/>
+
+- __Path Connector__ - Node.js
+- __Test API__ - POSTMAN
+- __Deploy__ - Heroku
+
+##### Database
+- __Used Attributes__ - MyShelf
 
 ### Acceptance Test
 | Case No.  | Case Name | Case description  | input(String()) | Expected result | Test result  |
@@ -92,8 +160,25 @@
 <img src="https://i.ibb.co/hMdg5FC/5.png" data-canonical-src="https://i.ibb.co/hMdg5FC/5.png" width="800" height="400"/>
 
 ### Technical
+##### Frontend
 <img src="https://i.ibb.co/kH67hyM/7.jpg" data-canonical-src="https://i.ibb.co/kH67hyM/7.jpg" width="800" height="400"/>
+
+- __UI Design__ - Vue.js
+- __Coding__ - Vue.js
+- __Test API__
+	- GetWishlist : แสดงข้อมูลหนังสือที่ต้องการซื้อ
+- __System Testing__
+- __Deploy__ - Heroku
+
+##### Backend
 <img src="https://i.ibb.co/vxphRKx/8.jpg" data-canonical-src="https://i.ibb.co/vxphRKx/8.jpg" width="800" height="400"/>
+
+- __Path Connector__ - Node.js
+- __Test API__ - POSTMAN
+- __Deploy__ - Heroku
+
+##### Database
+- __Used Attributes__ - MyWishlist
 
 ### Acceptance Test
 
@@ -113,8 +198,24 @@
  <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
 
 ### Technical
+##### Frontend
 <img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+
+- __UI Design__ - Vue.js
+- __Coding__ - Vue.js
+- __Test API__
+	- GetBook : แสดงหน้าหนังสือเพื่ออ่านเล่มนั้น
+- __System Testing__
+- __Deploy__ - Heroku
+##### Backend
 <img src="https://i.ibb.co/zGP7y2G/10.jpg" data-canonical-src="https://i.ibb.co/zGP7y2G/10.jpg" width="800" height="400"/>
+
+- __Path Connector__ - Node.js
+- __Test API__ - POSTMAN
+- __Deploy__ - Heroku
+
+##### Database
+- __Used Attributes__ - Book, MyShelf
 
 ### Acceptance Test
 
