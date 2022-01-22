@@ -45,6 +45,7 @@
 ## Payment Page
 
 ### User Flow
+<img src="https://i.ibb.co/vqC10qw/Payment.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
 
 ### UI Flow
  <img src="https://i.ibb.co/HzvT38H/3.png" data-canonical-src="https://i.ibb.co/HzvT38H/3.png" width="800" height="400"/>
@@ -65,6 +66,8 @@
 ## MyShelf Page
 
 ### User Flow
+<img src="https://i.ibb.co/Bw6gtWK/myshelf.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+
 
 ### UI Flow
 <img src="https://i.ibb.co/p3cBCd8/4.png" data-canonical-src="https://i.ibb.co/p3cBCd8/4.png" width="800" height="400"/>
@@ -83,6 +86,7 @@
 ## Wishlist Page
 
 ### User Flow
+<img src="https://i.ibb.co/3MBCPMc/wishlist.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
 
 ### UI Flow
 <img src="https://i.ibb.co/hMdg5FC/5.png" data-canonical-src="https://i.ibb.co/hMdg5FC/5.png" width="800" height="400"/>
@@ -103,7 +107,8 @@
 ## Book Page
 
 ### User Flow
-
+<img src="https://i.ibb.co/KrjqY63/book.jpg" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+     
 ### UI Flow
  <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
 
