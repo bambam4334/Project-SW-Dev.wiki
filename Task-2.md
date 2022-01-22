@@ -1,4 +1,4 @@
-# Read like a  Book
+# Read like a Book
 คือเว็บสำหรับเช่าหนังสือออนไลน์ให้สามารถอ่านหนังสือแบบ e-Book
 
  # Acceptance Tests
