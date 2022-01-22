@@ -4,7 +4,7 @@
 ## Main Page
 
 ### User Flow
-
+<img src="https://i.ibb.co/mNF61vs/main.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="700" height="200"/>
 ### UI Flow
 
 ### Technical
