@@ -57,7 +57,7 @@
 |  :---:  | :---  | :---  | :---  | :---  | :---  | :---:  | :---  | :---  |
 | 1  | Payment Success  | ชำระเงินสำเร็จ | 1234567899 | 541 | Miss Supawee Phasuksomwang | 12/24 | แสดงข้อความว่าชำระเงินเสร็จสิ้นแล้ว | Show Main Page  - "Add purchase books to bookshelf" |
 | 2  | Payment Failed| ชำระเงินล้มเหลว CVV ไม่ถูกต้อง | 1234567899 | 502 | Miss Supawee Phasuksomwang | 12/24 | แสดงข้อความว่าชำระเงินล้มเหลว | Show Payment Page - "Payment Failed " |
-| 3  | Payment Failed| ชำระเงินล้มเหลว เลขบัตร ไม่ถูกต้อง | 1234567899 | 541 | Miss Supawee Phasuksomwang | 12/24 | แสดงข้อความว่าชำระเงินล้มเหลว | Show Payment Page - "Payment Failed " |
+| 3  | Payment Failed| ชำระเงินล้มเหลว เลขบัตร ไม่ถูกต้อง | 1234566899 | 541 | Miss Supawee Phasuksomwang | 12/24 | แสดงข้อความว่าชำระเงินล้มเหลว | Show Payment Page - "Payment Failed " |
 | 4  | Payment Failed| ชื่อไม่ถูกต้อง | 1234567899 | 541 | Miss Supwee Phasuksomwang | 12/24 | แสดงข้อความว่าชำระเงินล้มเหลว | Show Payment Page - "Payment Failed " |
 | 5  | Payment Failed| ปีหมดอายุไม่ถูกต้อง | 1234567899 | 541 | Miss Supawee Phasuksomwang | 12/23 | แสดงข้อความว่าชำระเงินล้มเหลว | Show Payment Page - "Payment Failed " |
 
@@ -74,10 +74,10 @@
 <img src="https://i.ibb.co/M6X1Xs7/6.jpg" data-canonical-src="https://i.ibb.co/M6X1Xs7/6.jpg" width="800" height="400"/>
 
 ### Acceptance test
-| Case No.  | Case Name | Case description  | input(String()) |
-| ------------- | ------------- |  ------------- | ------------ |
-| 1 | Add to Cart Success | Add to Cart Success | นำหนังสือเข้ารถเข็นสำเร็จ | จำนวนเลขขึ้นข้างปุ่มตะกร้า |
-| 2 | Add to Cart Failed  | นำหนังสือเข้ารถเข็นไม่สำเร็จเพราะมีหนังสือเล่มนี้แล้ว | จำนวนเลขข้างปุ่มตะกร้าไม่เพิ่ม |
+| Case No.  | Case Name | Case description  | input(String()) | Expected result | Test result  |
+| ------------- | ------------- |  ------------- | ------------ | ---------| -----------|
+| 1 | Search Book Name Success  |  ค้นหาชื่อหนังสือที่ต้องการเจอ | ดาบพิฆาตอสูร | แสดงผลหนังสือที่ต้องการหา    |    Show MyShelf Page |
+| 2 | Search Book Name Failed   | ค้นหาชื่อหนังสือที่ต้องการไม่เจอ | ดสบพิฆาตอสูน |  แสดงข้อความว่าไม่พบหนังสือที่ต้องการ |  She MyShelf Page - "Can't find this Book."   |
 
 -----------------------------
 ## Wishlist Page
