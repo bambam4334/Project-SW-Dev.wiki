@@ -7,6 +7,7 @@
 <img src="https://i.ibb.co/mNF61vs/main.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
 
 ### UI Flow
+<img src="https://i.ibb.co/rtm8hZw/1.png" data-canonical-src="https://i.ibb.co/rtm8hZw/1.png" width="800" height="400"/>
 
 ### Technical
 
@@ -25,6 +26,7 @@
 ### User Flow
 
 ### UI Flow
+<img src="https://i.ibb.co/5Y3FKDc/2.png" data-canonical-src="https://i.ibb.co/5Y3FKDc/2.png" width="800" height="400"/>
 
 ### Technical
 
@@ -36,6 +38,7 @@
 ### User Flow
 
 ### UI Flow
+ <img src="https://i.ibb.co/HzvT38H/3.png" data-canonical-src="https://i.ibb.co/HzvT38H/3.png" width="800" height="400"/>
 
 ### Technical
 
@@ -47,6 +50,7 @@
 ### User Flow
 
 ### UI Flow
+<img src="https://i.ibb.co/p3cBCd8/4.png" data-canonical-src="https://i.ibb.co/p3cBCd8/4.png" width="800" height="400"/>
 
 ### Technical
 
@@ -57,6 +61,7 @@
 ### User Flow
 
 ### UI Flow
+<img src="https://i.ibb.co/hMdg5FC/5.png" data-canonical-src="https://i.ibb.co/hMdg5FC/5.png" width="800" height="400"/>
 
 ### Technical
 
@@ -68,6 +73,7 @@
 ### User Flow
 
 ### UI Flow
+ <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
 
 ### Technical
 
