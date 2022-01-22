@@ -10,6 +10,8 @@
 <img src="https://i.ibb.co/rtm8hZw/1.png" data-canonical-src="https://i.ibb.co/rtm8hZw/1.png" width="800" height="400"/>
 
 ### Technical
+<img src="https://i.ibb.co/C2qGMry/1.jpg" data-canonical-src="https://i.ibb.co/C2qGMry/1.jpg" width="800" height="400"/>
+<img src="hhttps://i.ibb.co/k0fG1Wx/2.jpg" data-canonical-src="https://i.ibb.co/k0fG1Wx/2.jpg" width="800" height="400"/>
 
 ### Acceptance test
 
@@ -30,6 +32,9 @@
 <img src="https://i.ibb.co/5Y3FKDc/2.png" data-canonical-src="https://i.ibb.co/5Y3FKDc/2.png" width="800" height="400"/>
 
 ### Technical
+<img src="https://i.ibb.co/KKWHPNC/3.jpg" data-canonical-src="https://i.ibb.co/KKWHPNC/3.jpg" width="800" height="400"/>
+<img src="https://i.ibb.co/xs7vLzd/4.jpg" data-canonical-src="https://i.ibb.co/xs7vLzd/4.jpg" width="800" height="400"/>
+
 
 ### Acceptance test
 | Case No.  | Case Name | Case description  | click("เพิ่มในตะกร้า") |  Expected result | Test Result  |
@@ -65,6 +70,8 @@
 <img src="https://i.ibb.co/p3cBCd8/4.png" data-canonical-src="https://i.ibb.co/p3cBCd8/4.png" width="800" height="400"/>
 
 ### Technical
+<img src="https://i.ibb.co/YWK6Wcs/5.jpg" data-canonical-src="https://i.ibb.co/YWK6Wcs/5.jpg" width="800" height="400"/>
+<img src="https://i.ibb.co/M6X1Xs7/6.jpg" data-canonical-src="https://i.ibb.co/M6X1Xs7/6.jpg" width="800" height="400"/>
 
 ### Acceptance test
 | Case No.  | Case Name | Case description  | input(String()) |
@@ -81,6 +88,8 @@
 <img src="https://i.ibb.co/hMdg5FC/5.png" data-canonical-src="https://i.ibb.co/hMdg5FC/5.png" width="800" height="400"/>
 
 ### Technical
+<img src="https://i.ibb.co/kH67hyM/7.jpg" data-canonical-src="https://i.ibb.co/kH67hyM/7.jpg" width="800" height="400"/>
+<img src="https://i.ibb.co/vxphRKx/8.jpg" data-canonical-src="https://i.ibb.co/vxphRKx/8.jpg" width="800" height="400"/>
 
 ### Acceptance test
 
@@ -93,6 +102,8 @@
  <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
 
 ### Technical
+<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+<img src="https://i.ibb.co/zGP7y2G/10.jpg" data-canonical-src="https://i.ibb.co/zGP7y2G/10.jpg" width="800" height="400"/>
 
 ### Acceptance test
 
