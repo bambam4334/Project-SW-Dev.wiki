@@ -11,13 +11,13 @@
 
 ### Acceptance test
 
-| First Header  | Second Header | 3              | 4            | 5            |    6        |
+| Case No.  | Case Name | Case description  | input(String()) | Expected result | Test Result |
 | ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- |
-| 1 | Search Book Name Success  |    dfsdsf  |        asdasd      |         asdasd     |      adsasd   |
-| 2 | Search Book Name Failed  |        asd    |     asd       |  asdasd       |      asdasd          |
-| 3 | Add to cart Failed  |        asd    |     asd       |  asdasd       |      asdasd          |
-| 4 | Add to cart Success   |        asd    |     asd       |  asdasd       |      asdasd          |
-| 5 | Select Book Success  |        asd    |     asd       |  asdasd       |      asdasd          |
+| 1 | Search Book Name Success  | ค้นหาชื่อหนังสือที่ต้องการเจอ | บทเรียนรักเส้นทางหัวใจ | แสดงผลหนังสือที่ต้องการหา | Show Main |
+| 2 | Search Book Name Failed  | หาชื่อหนังสือไม่เจอ | บทเลียนักเส้นมางกัวใต | แสดงข้อความว่าไม่พบหนังสือที่ต้องการ | Show Main - "Can't find this book"|
+| 3 | Add to cart Failed  | นำหนังสือที่ต้องการเข้าตะกร้าไม่สำเร็จ |     -      | แสดงข้อความว่านำหนังสือเข้าตะกร้าไม่สำเร็จเนื่องจากคุณมีอยู่แล้ว | Show Main - "Add to cart failed" |
+| 4 | Add to cart Success   | นำหนังสือที่ต้องการเข้าตะกร้าสำเร็จ |    -      | แสดงข้อความว่านำหนังสือเข้าตะกร้าสำเร็จ | Show Main - "Add to cart Success" |
+| 5 | Select Book Success  | เลือกดูข้อมูลหนังสือที่ต้องการสำเร็จ |     -      | แสดงหน้าข้อมูลของหนังสือที่เลือก |  Show info  |
 ------------------------------
 ## Book Info Page
 
