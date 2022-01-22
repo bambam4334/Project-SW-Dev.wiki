@@ -1,4 +1,5 @@
 #  User Flow
+<img src="ใส่ลิงค์รูปน้า" data-canonical-src="ใส่ลิงค์รูปน้า" width="800" height="400"/>
 
  # UI Flow
  <img src="https://i.ibb.co/rtm8hZw/1.png" data-canonical-src="https://i.ibb.co/rtm8hZw/1.png" width="800" height="400"/>
