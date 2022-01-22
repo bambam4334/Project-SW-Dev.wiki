@@ -1,17 +1,4 @@
-#  User Flow
- <img src="https://i.ibb.co/tpv71xs/bookinfo.png" data-canonical-src="https://i.ibb.co/tpv71xs/bookinfo.png" width="500" height="200"/>
- <img src="https://i.ibb.co/mNF61vs/main.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="700" height="200"/>
- <img src="https://i.ibb.co/Bw6gtWK/myshelf.png" data-canonical-src="https://i.ibb.co/Bw6gtWK/myshelf.png" width="500" height="200"/>
- <img src="https://i.ibb.co/vqC10qw/Payment.png" data-canonical-src="https://i.ibb.co/vqC10qw/Payment.png" width="700" height="200"/>
- <img src="https://i.ibb.co/3MBCPMc/wishlist.png" data-canonical-src="https://i.ibb.co/3MBCPMc/wishlist.png" width="500" height="200"/>
 
-# UI Flow
- <img src="https://i.ibb.co/rtm8hZw/1.png" data-canonical-src="https://i.ibb.co/rtm8hZw/1.png" width="800" height="400"/>
- <img src="https://i.ibb.co/5Y3FKDc/2.png" data-canonical-src="https://i.ibb.co/5Y3FKDc/2.png" width="800" height="400"/>
- <img src="https://i.ibb.co/HzvT38H/3.png" data-canonical-src="https://i.ibb.co/HzvT38H/3.png" width="800" height="400"/>
- <img src="https://i.ibb.co/p3cBCd8/4.png" data-canonical-src="https://i.ibb.co/p3cBCd8/4.png" width="800" height="400"/>
- <img src="https://i.ibb.co/hMdg5FC/5.png" data-canonical-src="https://i.ibb.co/hMdg5FC/5.png" width="800" height="400"/>
- <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
 
  # Acceptance Tests
 | Case No. | Case name | Case description | input(int(length=13)) | input(int(length=3)) | input(String()) | input(String(length=5)) | Expected result | Test Result
