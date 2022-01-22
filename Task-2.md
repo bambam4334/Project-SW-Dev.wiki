@@ -24,6 +24,7 @@
 ## Book Info Page
 
 ### User Flow
+<img src="https://i.ibb.co/tpv71xs/bookinfo.png" data-canonical-src="https://i.ibb.co/tpv71xs/bookinfo.png" width="800" height="400"/>
 
 ### UI Flow
 <img src="https://i.ibb.co/5Y3FKDc/2.png" data-canonical-src="https://i.ibb.co/5Y3FKDc/2.png" width="800" height="400"/>
@@ -31,10 +32,10 @@
 ### Technical
 
 ### Acceptance test
-| Case No.  | Case Name | Case description  | input(String()) | Expected result | Test Result |
-| ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- |
-| 1 |  | ค้นหาชื่อหนังสือที่ต้องการเจอ | บทเรียนรักเส้นทางหัวใจ | แสดงผลหนังสือที่ต้องการหา | Show Main |
-| 2 | Search Book Name Failed  | หาชื่อหนังสือไม่เจอ | บทเลียนักเส้นมางกัวใต | แสดงข้อความว่าไม่พบหนังสือที่ต้องการ | Show Main - "Can't find this book"|
+| Case No.  | Case Name | Case description  | click("เพิ่มในตะกร้า") |
+| ------------- | ------------- |  ------------- | ------------ |
+| 1 | Add to Cart Success | Add to Cart Success | นำหนังสือเข้ารถเข็นสำเร็จ | จำนวนเลขขึ้นข้างปุ่มตะกร้า |
+| 2 | Add to Cart Failed  | นำหนังสือเข้ารถเข็นไม่สำเร็จเพราะมีหนังสือเล่มนี้แล้ว | จำนวนเลขข้างปุ่มตะกร้าไม่เพิ่ม |
 ------------------------------
 ## Payment Page
 
