@@ -1,7 +1,7 @@
 #  User Flow
 
  # UI Flow
-
+<img src="https://ibb.co/8B0vwj7src="https://ibb.co/8B0vwj7" width="250" height="90"/>
  # Acceptance Tests
 | Case No. | Case name | Case description | input(int(length=13)) | input(int(length=3)) | input(String()) | input(String(length=5)) | Expected result | Test Result
 |  :---:  | :---  | :---  | :---  | :---  | :---  | :---:  | :---  | :---  |
