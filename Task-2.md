@@ -1,11 +1,11 @@
 # Read like a Book
 คือเว็บสำหรับเช่าหนังสือออนไลน์ให้ผู้ใช้สามารถเช่าอ่านหนังสือในรูปแบบ e-Book โดยมีหน้าหลักๆ 6 หน้าดังนี้
-- __ Main Page__ 
-- __ Book Info Page__ 
-- __ Payment Page__ 
-- __ MyShelf Page__ 
-- __ Wishlist Page__ 
-- __ Book Page__ 
+- __1. Main Page__ 
+- __2. Book Info Page__ 
+- __3. Payment Page__ 
+- __4. MyShelf Page__ 
+- __5. Wishlist Page__ 
+- __6. Book Page__ 
 ## 1.Main Page
 
 ### User Flow
@@ -194,9 +194,9 @@
 
 | Case No.  | Case Name | Case description  | input(String()) | Expected result | Test result  |
 | ------------- | ------------- |  ------------- | ------------ | ---------| -----------|
-| 1 | Search Book Name Success |  ค้นหาชื่อหนังสือที่ต้องการเจอ | มหาเวทย์ผนึกมาร เล่ม 1 | แสดงผลหนังสือที่ต้องการหา   |Show Wishlist Page |
-| 2 | Search Book Name Failed   | ค้นหาชื่อหนังสือที่ต้องการไม่เจอเพราะไม่มีใน Wishlist | มหาเวฎผนึกฒ์มาณ |  แสดงข้อความว่าไม่พบหนังสือที่ต้องการ | Show Wishlist Page - "Can't find this book."  |
-| 3 | Search Book Name Failed   | ค้นหาชื่อหนังสือที่ต้องการไม่เจอเพราะไม่มีใน Wishlist | มหาเวทย์ผนึกมาร เล่ม 5 |  แสดงข้อความว่าไม่มีหนังสือที่คุณต้องการ | Show Wishlist Page  - "Can't find this book."   |
+| 1 | xxxxxx  |  xxxxx | x | x    |  x|
+| 2 | xxxxx   | x | x |  x | x   |
+| 3 | xxxxx   | x | x |  x | x   |
 
 ------------------------------
 ## 6.Book Page
