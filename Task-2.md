@@ -225,9 +225,10 @@
 - __Deploy__ - Heroku
 
 ##### Database
-<img src="https://i.ibb.co/q7HQ27N/DBBB.png" data-canonical-src="https://i.ibb.co/q7HQ27N/DBBB.png" width="750" height="400"/>
-
 - __Used Attributes__ - Book, MyShelf
+
+##### Main Database
+<img src="https://i.ibb.co/q7HQ27N/DBBB.png" data-canonical-src="https://i.ibb.co/q7HQ27N/DBBB.png" width="750" height="400"/>
 
 ### Acceptance Test
 
