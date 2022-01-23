@@ -12,6 +12,9 @@
 ### User Flow
 <img src="https://i.ibb.co/mNF61vs/main.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
 
+ค้นหาหนังสือด้วยช่องค้นหาจากหน้าหลัก - พิมพ์ชื่อหนังสือที่ต้องการค้นหา -> แสดงหนังสือที่ตรงกับชื่อหนังสือที่พิมพ์ลงไปในช่องค้นหา
+เลือกหนังสือจากหน้าหลัก - กดที่เล่มหนังสือที่ต้องการเลือก -> แสดงข้อมูลหนังสือที่เลือก
+
 ### UI Flow
 <img src="https://i.ibb.co/rtm8hZw/1.png" data-canonical-src="https://i.ibb.co/rtm8hZw/1.png" width="800" height="400"/>
 
