@@ -1,7 +1,12 @@
 # Read like a Book
-คือเว็บสำหรับเช่าหนังสือออนไลน์ให้สามารถอ่านหนังสือแบบ e-Book
-
-## Main Page
+คือเว็บสำหรับเช่าหนังสือออนไลน์ให้ผู้ใช้สามารถเช่าอ่านหนังสือในรูปแบบ e-Book โดยมีหน้าหลักๆ 6 หน้าดังนี้
+- __1. Main Page__ 
+- __2. Book Info Page__ 
+- __3. Payment Page__ 
+- __4. MyShelf Page__ 
+- __5. Wishlist Page__ 
+- __6. Book Page__ 
+## 1.Main Page
 
 ### User Flow
 <img src="https://i.ibb.co/mNF61vs/main.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
@@ -42,7 +47,7 @@
 | 4 | Add to cart Success   | นำหนังสือที่ต้องการเข้าตะกร้าสำเร็จ |    -      | แสดงข้อความว่านำหนังสือเข้าตะกร้าสำเร็จ | Show Main - "Add to cart Success" |
 | 5 | Select Book Success  | เลือกดูข้อมูลหนังสือที่ต้องการสำเร็จ |     -      | แสดงหน้าข้อมูลของหนังสือที่เลือก |  Show info  |
 ------------------------------
-## Book Info Page
+## 2.Book Info Page
 
 ### User Flow
 <img src="https://i.ibb.co/tpv71xs/bookinfo.png" data-canonical-src="https://i.ibb.co/tpv71xs/bookinfo.png" width="800" height="400"/>
@@ -77,7 +82,7 @@
 | 1 | Add to Cart Success | Add to Cart Success | นำหนังสือเข้ารถเข็นสำเร็จ | จำนวนเลขขึ้นข้างปุ่มตะกร้า | แสดงข้อความว่าเพิ่มสินค้าในตะกร้าสำเร็จ | Show Book Info Page - "Add to cart Success" |
 | 2 | Add to Cart Failed  | นำหนังสือเข้ารถเข็นไม่สำเร็จเพราะมีหนังสือเล่มนี้แล้ว | จำนวนเลขข้างปุ่มตะกร้าไม่เพิ่ม | แสดงข้อความว่าเพิ่มสินค้าในตะกร้าไม่สำเร็จเนื่องจากคุณได้เพิ่มสินค้านี้ไปแล้ว | Show Book Info  Page  - "Add to cart Failed" |
 ------------------------------
-## Payment Page
+## 3.Payment Page
 
 ### User Flow
 <img src="https://i.ibb.co/vqC10qw/Payment.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
@@ -119,7 +124,7 @@
 | 5  | Payment Failed| ปีหมดอายุไม่ถูกต้อง | 1234567899 | 541 | Miss Supawee Phasuksomwang | 12/23 | แสดงข้อความว่าชำระเงินล้มเหลว | Show Payment Page - "Payment Failed " |
 
 -------------------------------
-## MyShelf Page
+## 4.MyShelf Page
 
 ### User Flow
 <img src="https://i.ibb.co/Bw6gtWK/myshelf.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
@@ -156,7 +161,7 @@
 | 2 | Search Book Name Failed   | ค้นหาชื่อหนังสือที่ต้องการไม่เจอ | ดสบพิฆาตอสูน |  แสดงข้อความว่าไม่พบหนังสือที่ต้องการ |  She MyShelf Page - "Can't find this Book."   |
 
 -----------------------------
-## Wishlist Page
+## 5.Wishlist Page
 
 ### User Flow
 <img src="https://i.ibb.co/3MBCPMc/wishlist.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
@@ -194,7 +199,7 @@
 | 3 | xxxxx   | x | x |  x | x   |
 
 ------------------------------
-## Book Page
+## 6.Book Page
 
 ### User Flow
 <img src="https://i.ibb.co/KrjqY63/book.jpg" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
