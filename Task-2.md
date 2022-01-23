@@ -22,9 +22,9 @@
 - __UI Design__ - Vue.js
 - __Coding__ - Vue.js
 - __Test API__
-	- GetBookIntroByNew : แสดงข้อมูลเบื้องต้นหนังสือทั้งหมดที่เข้ามาใหม่
-	- GetBookIntroByRecommend : แสดงข้อมูลเบื้องต้นหนังสือทั้งหมดที่แนะนำ
-	- GetBookIntroByCategory : แสดงข้อมูลเบื้องต้นหนังสือทั้งหมดตามหมวดหมู่ที่เลือก
+	- Method [GET] Return [JSON] GetBookIntroByNew : แสดงข้อมูลเบื้องต้นหนังสือทั้งหมดที่เข้ามาใหม่
+	- Method [GET] Return [JSON] GetBookIntroByRecommend : แสดงข้อมูลเบื้องต้นหนังสือทั้งหมดที่แนะนำ
+	- Method [GET] Return [JSON] GetBookIntroByCategory : แสดงข้อมูลเบื้องต้นหนังสือทั้งหมดตามหมวดหมู่ที่เลือก
 - __System Testing__
 - __Deploy__ - Heroku
 
@@ -63,7 +63,7 @@
 - __UI Design__ - Vue.js
 - __Coding__ - Vue.js
 - __Test API__
-	- GetBookByName : แสดงข้อมูลหนังสือตามชื่อที่เลือก
+	- Method [GET] Return [JSON] GetBookByName : แสดงข้อมูลหนังสือตามชื่อที่เลือก
 - __System Testing__
 - __Deploy - Heroku__
 
@@ -98,8 +98,8 @@
 - __UI Design__ - Vue.js
 - __Coding__ - Vue.js
 - __Test API__
-	- GetCart : แสดงข้อมูลหนังสือทั้งหมดที่เก็บไว้ในรถเข็น
-	- BuyBook : ยืนยันการซื้อหนังสือที่เลือก
+	- Method [GET] Return [JSON] GetCart : แสดงข้อมูลหนังสือทั้งหมดที่เก็บไว้ในรถเข็น
+	- Method [POST] Return [JSON] BuyBook : ยืนยันการซื้อหนังสือที่เลือก
 - __System Testing__
 - __Deploy - Heroku__
 
@@ -141,7 +141,7 @@
 - __UI Design__ - Vue.js
 - __Coding__ - Vue.js
 - __Test API__
-	- GetBookshelf : แสดงข้อมูลหนังสือที่ซื้อแล้วทั้งหมด
+	- Method [GET] Return [JSON] GetBookshelf : แสดงข้อมูลหนังสือที่ซื้อแล้วทั้งหมด
 - __System Testing__
 - __Deploy__ - Heroku
 
@@ -177,7 +177,7 @@
 - __UI Design__ - Vue.js
 - __Coding__ - Vue.js
 - __Test API__
-	- GetWishlist : แสดงข้อมูลหนังสือที่ต้องการซื้อ
+	- Method [Get] Return [JSON] GetWishlist : แสดงข้อมูลหนังสือที่ต้องการซื้อ
 - __System Testing__
 - __Deploy__ - Heroku
 
@@ -215,7 +215,7 @@
 - __UI Design__ - Vue.js
 - __Coding__ - Vue.js
 - __Test API__
-	- GetBook : แสดงหน้าหนังสือเพื่ออ่านเล่มนั้น
+	- Method [GET] Return [JSON] GetBook : แสดงหน้าหนังสือเพื่ออ่านเล่มนั้น
 - __System Testing__
 - __Deploy__ - Heroku
 ##### Backend
