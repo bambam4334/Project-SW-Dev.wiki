@@ -23,7 +23,7 @@
 - __Deploy__ - Heroku
 
 ##### Backend
-<img src="hhttps://i.ibb.co/k0fG1Wx/2.jpg" data-canonical-src="https://i.ibb.co/k0fG1Wx/2.jpg" width="800" height="400"/>
+<img src="https://i.ibb.co/k0fG1Wx/2.jpg" data-canonical-src="https://i.ibb.co/k0fG1Wx/2.jpg" width="800" height="400"/>
 
 - __Path Connector__ - Node.js
 - __Test API__ - POSTMAN
@@ -87,6 +87,8 @@
 
 ### Technical
 ##### Frontend
+<img src="https://i.ibb.co/1Q2hxSc/payment-front.jpg"  width="800" height="400"/>
+
 - __UI Design__ - Vue.js
 - __Coding__ - Vue.js
 - __Test API__
@@ -96,6 +98,9 @@
 - __Deploy - Heroku__
 
 ##### Backend
+
+<img src="https://i.ibb.co/WGqdY4p/payment-back.png"  width="800" height="400"/>
+
 - __Path Connector__ - Node.js
 - __Test API__ - POSTMAN
 - __Deploy__ - Heroku
