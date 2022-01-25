@@ -18,7 +18,7 @@
 
 
 ### User Flow
-<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20add%20book%20to%20a%20cart.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20add%20book%20to%20a%20cart.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
 
     ค้นหาหนังสือด้วยช่องค้นหาจากหน้าหลัก - พิมพ์ชื่อหนังสือที่ต้องการค้นหา -> แสดงหนังสือที่ตรงกับชื่อหนังสือที่พิมพ์ลงไปในช่องค้นหา
 เลือกหนังสือจากหน้าหลัก - กดที่เล่มหนังสือที่ต้องการเลือก -> แสดงข้อมูลหนังสือที่เลือก
@@ -97,7 +97,7 @@
 ## 3. Flow Delete From Wishlists
 
 ### User Flow
-<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20delete%20from%20wishlists.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20delete%20from%20wishlists.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
 
 ### UI Flow
  <img src="https://i.ibb.co/HzvT38H/3.png" data-canonical-src="https://i.ibb.co/HzvT38H/3.png" width="800" height="400"/>
@@ -139,7 +139,7 @@
 ## 4. Flow Payment
 
 ### User Flow
-<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20payment.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20payment.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
 
 
 ### UI Flow
@@ -176,7 +176,7 @@
 ## 5. Flow Read A Book
 
 ### User Flow
-<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20read%20a%20book.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20read%20a%20book.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
 
 ### UI Flow
 <img src="https://i.ibb.co/hMdg5FC/5.png" data-canonical-src="https://i.ibb.co/hMdg5FC/5.png" width="800" height="400"/>
@@ -281,7 +281,7 @@
 ## 8. Flow View Category
 
 ### User Flow
-<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20category.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20category.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
      
 ### UI Flow
  <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
@@ -314,7 +314,7 @@
 ## 9. Flow View My Books
 
 ### User Flow
-<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20my%20books.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20my%20books.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
      
 ### UI Flow
  <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
@@ -347,7 +347,7 @@
 ## 10. Flow View My Wishlists
 
 ### User Flow
-<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20my%20wishlists.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20my%20wishlists.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
      
 ### UI Flow
  <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
@@ -380,7 +380,7 @@
 ## 11. Flow View New Coming
 
 ### User Flow
-<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20new%20coming.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20new%20coming.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
      
 ### UI Flow
  <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
@@ -413,7 +413,7 @@
 ## 12. Flow View Recommended
 
 ### User Flow
-<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20recommended.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20recommended.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
      
 ### UI Flow
  <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
