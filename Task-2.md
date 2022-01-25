@@ -1,11 +1,17 @@
 # Read like a Book
 คือเว็บสำหรับเช่าหนังสือออนไลน์ให้ผู้ใช้สามารถเช่าอ่านหนังสือในรูปแบบ e-Book โดยมีหน้าหลักๆ 6 หน้าดังนี้
-1. Main Page
-2. Book Info Page
-3. Payment Page
-4. MyShelf Page
-5. Wishlist Page 
-6. Book Page
+1. Flow Add Book To A Cart
+2. Flow Add From Wishlists
+3. Flow Delete From Wishlists
+4. Flow Payment
+5. Flow Read A Book
+6. Flow Search Book
+7. Flow View Book Info
+8. Flow View Category
+9. Flow View My Books
+10. Flow View My Wishlists
+11. Flow View New Coming
+12. Flow View Recommended
 ------------------------
 ## 1.Main Page
 
