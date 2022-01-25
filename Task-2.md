@@ -13,7 +13,9 @@
 11. Flow View New Coming
 12. Flow View Recommended
 ------------------------
-## 1.Main Page
+## 1. Flow Add Book To A Cart
+
+
 
 ### User Flow
 <img src="https://i.ibb.co/mNF61vs/main.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
@@ -57,7 +59,7 @@
 | 4 | Add to cart Success   | นำหนังสือที่ต้องการเข้าตะกร้าสำเร็จ |    -      | แสดงข้อความว่านำหนังสือเข้าตะกร้าสำเร็จ | Show Main - "Add to cart Success" |
 | 5 | Select Book Success  | เลือกดูข้อมูลหนังสือที่ต้องการสำเร็จ |     -      | แสดงหน้าข้อมูลของหนังสือที่เลือก |  Show info  |
 ------------------------------
-## 2.Book Info Page
+## 2. Flow Add From Wishlists
 
 ### User Flow
 <img src="https://i.ibb.co/tpv71xs/bookinfo.png" data-canonical-src="https://i.ibb.co/tpv71xs/bookinfo.png" width="800" height="400"/>
@@ -92,7 +94,7 @@
 | 1 | Add to Cart Success | Add to Cart Success | นำหนังสือเข้ารถเข็นสำเร็จ | จำนวนเลขขึ้นข้างปุ่มตะกร้า | แสดงข้อความว่าเพิ่มสินค้าในตะกร้าสำเร็จ | Show Book Info Page - "Add to cart Success" |
 | 2 | Add to Cart Failed  | นำหนังสือเข้ารถเข็นไม่สำเร็จเพราะมีหนังสือเล่มนี้แล้ว | จำนวนเลขข้างปุ่มตะกร้าไม่เพิ่ม | แสดงข้อความว่าเพิ่มสินค้าในตะกร้าไม่สำเร็จเนื่องจากคุณได้เพิ่มสินค้านี้ไปแล้ว | Show Book Info  Page  - "Add to cart Failed" |
 ------------------------------
-## 3.Payment Page
+## 3. Flow Delete From Wishlists
 
 ### User Flow
 <img src="https://i.ibb.co/vqC10qw/Payment.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
@@ -134,7 +136,7 @@
 | 5  | Payment Failed| ปีหมดอายุไม่ถูกต้อง | 1234567899 | 541 | Miss Supawee Phasuksomwang | 12/23 | แสดงข้อความว่าชำระเงินล้มเหลว | Show Payment Page - "Payment Failed " |
 
 -------------------------------
-## 4.MyShelf Page
+## 4. Flow Payment
 
 ### User Flow
 <img src="https://i.ibb.co/Bw6gtWK/myshelf.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
@@ -171,7 +173,7 @@
 | 2 | Search Book Name Failed   | ค้นหาชื่อหนังสือที่ต้องการไม่เจอ | ดสบพิฆาตอสูน |  แสดงข้อความว่าไม่พบหนังสือที่ต้องการ |  She MyShelf Page - "Can't find this Book."   |
 
 -----------------------------
-## 5.Wishlist Page
+## 5. Flow Read A Book
 
 ### User Flow
 <img src="https://i.ibb.co/3MBCPMc/wishlist.png" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
@@ -209,7 +211,7 @@
 | 3 | Search Book Name Failed   | ค้นหาชื่อหนังสือที่ต้องการไม่เจอเพราะไม่มีใน Wishlist | มหาเวทย์ผนึกมาร เล่ม 5 |  แสดงข้อความว่าไม่มีหนังสือที่คุณต้องการ | Show Wishlist Page  - "Can't find this book."   |
 
 ------------------------------
-## 6.Book Page
+## 6. Flow Search Book
 
 ### User Flow
 <img src="https://i.ibb.co/KrjqY63/book.jpg" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
@@ -241,7 +243,13 @@
 <img src="https://i.ibb.co/q7HQ27N/DBBB.png" data-canonical-src="https://i.ibb.co/q7HQ27N/DBBB.png" width="750" height="400"/>
 
 
-
+### 6. Flow Search Book
+### 7. Flow View Book Info
+### 8. Flow View Category
+### 9. Flow View My Books
+10. Flow View My Wishlists
+11. Flow View New Coming
+12. Flow View Recommended
 ---------------------------------
 
 
