@@ -24,7 +24,7 @@
 เลือกหนังสือจากหน้าหลัก - กดที่เล่มหนังสือที่ต้องการเลือก -> แสดงข้อมูลหนังสือที่เลือก
 
 ### UI Flow
-<img src="https://i.ibb.co/rtm8hZw/1.png" data-canonical-src="https://i.ibb.co/rtm8hZw/1.png" width="800" height="400"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20add%20book%20to%20cart.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20add%20book%20to%20cart.png" width="900" height="400"/>
 
 ### Technical
 ##### Frontend
@@ -65,7 +65,7 @@
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20add%20from%20wishlists.png?raw=true" data-canonical-src="https://i.ibb.co/tpv71xs/bookinfo.png" width="800" height="400"/>
 
 ### UI Flow
-<img src="https://i.ibb.co/5Y3FKDc/2.png" data-canonical-src="https://i.ibb.co/5Y3FKDc/2.png" width="800" height="400"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20add%20to%20wishliets.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20add%20to%20wishliets.png" width="900" height="400"/>
 
 ### Technical
 ##### Frontend
@@ -100,7 +100,7 @@
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20delete%20from%20wishlists.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
 
 ### UI Flow
- <img src="https://i.ibb.co/HzvT38H/3.png" data-canonical-src="https://i.ibb.co/HzvT38H/3.png" width="800" height="400"/>
+ <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20delete%20from%20wishlists.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20delete%20from%20wishlists.png" width="900" height="400"/>
 
 ### Technical
 ##### Frontend
@@ -143,7 +143,7 @@
 
 
 ### UI Flow
-<img src="https://i.ibb.co/p3cBCd8/4.png" data-canonical-src="https://i.ibb.co/p3cBCd8/4.png" width="800" height="400"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20payment.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20payment.png" width="900" height="400"/>
 
 ### Technical
 ##### Frontend
@@ -179,7 +179,7 @@
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20read%20a%20book.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
 
 ### UI Flow
-<img src="https://i.ibb.co/hMdg5FC/5.png" data-canonical-src="https://i.ibb.co/hMdg5FC/5.png" width="800" height="400"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20read%20a%20book.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20read%20a%20book.png" width="900" height="400"/>
 
 ### Technical
 ##### Frontend
@@ -217,7 +217,7 @@
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20search%20book.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
      
 ### UI Flow
- <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+ <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20search%20book.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20search%20book.png" width="1200" height="400"/>
 
 ### Technical
 ##### Frontend
@@ -251,7 +251,7 @@
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20book%20info.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
      
 ### UI Flow
- <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+ <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20book%20info.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20book%20info.png" width="900" height="400"/>
 
 ### Technical
 ##### Frontend
@@ -284,11 +284,11 @@
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20category.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
      
 ### UI Flow
- <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+ <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20category.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="900" height="400"/>
 
 ### Technical
 ##### Frontend
-<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20category.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20category.png" width="800" height="400"/>
 
 - __UI Design__ - Vue.js
 - __Coding__ - Vue.js
@@ -317,11 +317,11 @@
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20my%20books.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
      
 ### UI Flow
- <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+ <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20my%20books.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20my%20books.png" width="900" height="400"/>
 
 ### Technical
 ##### Frontend
-<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20my%20books.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20my%20books.png" width="800" height="400"/>
 
 - __UI Design__ - Vue.js
 - __Coding__ - Vue.js
@@ -350,11 +350,11 @@
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20my%20wishlists.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
      
 ### UI Flow
- <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+ <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20my%20wishlists.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20my%20wishlists.png" width="900" height="400"/>
 
 ### Technical
 ##### Frontend
-<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20my%20wishlists.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20my%20wishlists.png" width="800" height="400"/>
 
 - __UI Design__ - Vue.js
 - __Coding__ - Vue.js
@@ -383,11 +383,11 @@
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20new%20coming.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
      
 ### UI Flow
- <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+ <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20new%20coming.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20new%20coming.png" width="900" height="400"/>
 
 ### Technical
 ##### Frontend
-<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20new%20coming.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20new%20coming.png" width="800" height="400"/>
 
 - __UI Design__ - Vue.js
 - __Coding__ - Vue.js
@@ -416,11 +416,11 @@
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/userflow/flow%20view%20recommended.png?raw=true" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="250"/>
      
 ### UI Flow
- <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+ <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20recommended.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/ui%20flow/ui%20flow%20view%20recommended.png" width="900" height="400"/>
 
 ### Technical
 ##### Frontend
-<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="1200" height="400"/>
 
 - __UI Design__ - Vue.js
 - __Coding__ - Vue.js
