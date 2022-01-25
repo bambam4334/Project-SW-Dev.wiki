@@ -243,15 +243,203 @@
 <img src="https://i.ibb.co/q7HQ27N/DBBB.png" data-canonical-src="https://i.ibb.co/q7HQ27N/DBBB.png" width="750" height="400"/>
 
 
-### 6. Flow Search Book
-### 7. Flow View Book Info
-### 8. Flow View Category
-### 9. Flow View My Books
-10. Flow View My Wishlists
-11. Flow View New Coming
-12. Flow View Recommended
 ---------------------------------
 
+## 7. Flow View Book Info
+
+### User Flow
+<img src="https://i.ibb.co/KrjqY63/book.jpg" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+     
+### UI Flow
+ <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+
+### Technical
+##### Frontend
+<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+
+- __UI Design__ - Vue.js
+- __Coding__ - Vue.js
+- __Test API__
+	- Method [GET] Return [JSON] GetBook : แสดงหน้าหนังสือเพื่ออ่านเล่มนั้น
+- __System Testing__
+- __Deploy__ - Heroku
+##### Backend
+<img src="https://i.ibb.co/zGP7y2G/10.jpg" data-canonical-src="https://i.ibb.co/zGP7y2G/10.jpg" width="800" height="400"/>
+
+- __Path Connector__ - Node.js
+- __Test API__ - POSTMAN
+- __Deploy__ - Heroku
+
+##### Database
+- __Used Attributes__ - Book, MyShelf
+
+##### Main Database
+<img src="https://i.ibb.co/q7HQ27N/DBBB.png" data-canonical-src="https://i.ibb.co/q7HQ27N/DBBB.png" width="750" height="400"/>
 
 
+---------------------------------
+## 8. Flow View Category
 
+### User Flow
+<img src="https://i.ibb.co/KrjqY63/book.jpg" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+     
+### UI Flow
+ <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+
+### Technical
+##### Frontend
+<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+
+- __UI Design__ - Vue.js
+- __Coding__ - Vue.js
+- __Test API__
+	- Method [GET] Return [JSON] GetBook : แสดงหน้าหนังสือเพื่ออ่านเล่มนั้น
+- __System Testing__
+- __Deploy__ - Heroku
+##### Backend
+<img src="https://i.ibb.co/zGP7y2G/10.jpg" data-canonical-src="https://i.ibb.co/zGP7y2G/10.jpg" width="800" height="400"/>
+
+- __Path Connector__ - Node.js
+- __Test API__ - POSTMAN
+- __Deploy__ - Heroku
+
+##### Database
+- __Used Attributes__ - Book, MyShelf
+
+##### Main Database
+<img src="https://i.ibb.co/q7HQ27N/DBBB.png" data-canonical-src="https://i.ibb.co/q7HQ27N/DBBB.png" width="750" height="400"/>
+
+
+---------------------------------
+## 9. Flow View My Books
+
+### User Flow
+<img src="https://i.ibb.co/KrjqY63/book.jpg" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+     
+### UI Flow
+ <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+
+### Technical
+##### Frontend
+<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+
+- __UI Design__ - Vue.js
+- __Coding__ - Vue.js
+- __Test API__
+	- Method [GET] Return [JSON] GetBook : แสดงหน้าหนังสือเพื่ออ่านเล่มนั้น
+- __System Testing__
+- __Deploy__ - Heroku
+##### Backend
+<img src="https://i.ibb.co/zGP7y2G/10.jpg" data-canonical-src="https://i.ibb.co/zGP7y2G/10.jpg" width="800" height="400"/>
+
+- __Path Connector__ - Node.js
+- __Test API__ - POSTMAN
+- __Deploy__ - Heroku
+
+##### Database
+- __Used Attributes__ - Book, MyShelf
+
+##### Main Database
+<img src="https://i.ibb.co/q7HQ27N/DBBB.png" data-canonical-src="https://i.ibb.co/q7HQ27N/DBBB.png" width="750" height="400"/>
+
+
+---------------------------------
+## 10. Flow View My Wishlists
+
+### User Flow
+<img src="https://i.ibb.co/KrjqY63/book.jpg" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+     
+### UI Flow
+ <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+
+### Technical
+##### Frontend
+<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+
+- __UI Design__ - Vue.js
+- __Coding__ - Vue.js
+- __Test API__
+	- Method [GET] Return [JSON] GetBook : แสดงหน้าหนังสือเพื่ออ่านเล่มนั้น
+- __System Testing__
+- __Deploy__ - Heroku
+##### Backend
+<img src="https://i.ibb.co/zGP7y2G/10.jpg" data-canonical-src="https://i.ibb.co/zGP7y2G/10.jpg" width="800" height="400"/>
+
+- __Path Connector__ - Node.js
+- __Test API__ - POSTMAN
+- __Deploy__ - Heroku
+
+##### Database
+- __Used Attributes__ - Book, MyShelf
+
+##### Main Database
+<img src="https://i.ibb.co/q7HQ27N/DBBB.png" data-canonical-src="https://i.ibb.co/q7HQ27N/DBBB.png" width="750" height="400"/>
+
+
+---------------------------------
+## 11. Flow View New Coming
+
+### User Flow
+<img src="https://i.ibb.co/KrjqY63/book.jpg" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+     
+### UI Flow
+ <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+
+### Technical
+##### Frontend
+<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+
+- __UI Design__ - Vue.js
+- __Coding__ - Vue.js
+- __Test API__
+	- Method [GET] Return [JSON] GetBook : แสดงหน้าหนังสือเพื่ออ่านเล่มนั้น
+- __System Testing__
+- __Deploy__ - Heroku
+##### Backend
+<img src="https://i.ibb.co/zGP7y2G/10.jpg" data-canonical-src="https://i.ibb.co/zGP7y2G/10.jpg" width="800" height="400"/>
+
+- __Path Connector__ - Node.js
+- __Test API__ - POSTMAN
+- __Deploy__ - Heroku
+
+##### Database
+- __Used Attributes__ - Book, MyShelf
+
+##### Main Database
+<img src="https://i.ibb.co/q7HQ27N/DBBB.png" data-canonical-src="https://i.ibb.co/q7HQ27N/DBBB.png" width="750" height="400"/>
+
+
+---------------------------------
+## 12. Flow View Recommended
+
+### User Flow
+<img src="https://i.ibb.co/KrjqY63/book.jpg" data-canonical-src="https://i.ibb.co/mNF61vs/main.png" width="900" height="200"/>
+     
+### UI Flow
+ <img src="https://i.ibb.co/BV9bKgq/6.png" data-canonical-src="https://i.ibb.co/BV9bKgq/6.png" width="800" height="400"/>
+
+### Technical
+##### Frontend
+<img src="https://i.ibb.co/pPG0pTL/9.jpg" data-canonical-src="https://i.ibb.co/pPG0pTL/9.jpg" width="800" height="400"/>
+
+- __UI Design__ - Vue.js
+- __Coding__ - Vue.js
+- __Test API__
+	- Method [GET] Return [JSON] GetBook : แสดงหน้าหนังสือเพื่ออ่านเล่มนั้น
+- __System Testing__
+- __Deploy__ - Heroku
+##### Backend
+<img src="https://i.ibb.co/zGP7y2G/10.jpg" data-canonical-src="https://i.ibb.co/zGP7y2G/10.jpg" width="800" height="400"/>
+
+- __Path Connector__ - Node.js
+- __Test API__ - POSTMAN
+- __Deploy__ - Heroku
+
+##### Database
+- __Used Attributes__ - Book, MyShelf
+
+##### Main Database
+<img src="https://i.ibb.co/q7HQ27N/DBBB.png" data-canonical-src="https://i.ibb.co/q7HQ27N/DBBB.png" width="750" height="400"/>
+
+
+---------------------------------
