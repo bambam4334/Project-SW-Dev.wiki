@@ -139,7 +139,8 @@
  
 | Case No.  | Case Name | Case description  | click("เพิ่มในตะกร้า") | Expected result | Test Result |
 | ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- |
-| 1 | Delete From Wishlists Success  | ลบหนังสือใน Wishlists สำเร็จ | หนังสือถูกลบออกจาก Wishlists | หนังสือที่ต้องการลบถูกลบออกจาก Wishlists | |
+| 1 | Delete From Wishlists Success  | ลบหนังสือใน Wishlists สำเร็จ | หนังสือถูกลบออกจาก Wishlists | หนังสือที่ต้องการลบถูกลบออกจาก Wishlists |  
+
 -------------------------------
 ## 4. Flow Payment
 
@@ -178,12 +179,16 @@
 - __Used Attributes__ - MyShelf
 
 ### Acceptance Test
-| Case No.  | Case Name | Case description  | input(String()) | Expected result | Test result  |
-| ------------- | ------------- |  ------------- | ------------ | ---------| -----------|
-| 1 | Search Book Name Success  |  ค้นหาชื่อหนังสือที่ต้องการเจอ | ดาบพิฆาตอสูร | แสดงผลหนังสือที่ต้องการหา    |    Show MyShelf Page |
-| 2 | Search Book Name Failed   | ค้นหาชื่อหนังสือที่ต้องการไม่เจอ | ดสบพิฆาตอสูน |  แสดงข้อความว่าไม่พบหนังสือที่ต้องการ |  She MyShelf Page - "Can't find this Book."   |
 
+| Case No.  | Case Name | Case description  | input(int(length=13)) | input(int(length=3)) | input(String()) | input(String(length=5)) | Expected result | Test Result |
+| ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- | ----------- | ----------- | ----------- | 
+| 1 | Payment Success | ชำระเงินสำเร็จ | 1234567899 | 541 | Miss Supawee Phasuksomwang | 12/24 |แสดงข้อความว่า "ชำระเงินเสร็จสิ้น" | |
+| 2 | Payment Failed | ชำระเงินล้มเหลว CVV ไม่ถูกต้อง | 1234567899 | 502 |Miss Supawee Phasuksomwang | 12/24 | แสดงข้อความว่า "ชำระเงินล้มเหลว กรุณาตรวจสอบข้อมูลอีกครั้ง" | |
+| 3 | Payment Failed | ชำระเงินล้มเหลว เลขบัตร ไม่ถูกต้อง | 1234568899 | 541 | Miss Supawee Phasuksomwang | 12/24 | แสดงข้อความว่า "ชำระเงินล้มเหลว กรุณาตรวจสอบข้อมูลอีกครั้ง" | |
+| 4 | Payment Failed | ชื่อไม่ถูกต้อง | 1234567899 | 541 | Miss Supwee Phasuksomwang | 12/24 | แสดงข้อความว่า "ชำระเงินล้มเหลว กรุณาตรวจสอบข้อมูลอีกครั้ง" | |
+| 5 | Payment Failed | ปีหมดอายุไม่ถูกต้อง | 1234567899 | 541 | Miss Supawee Phasuksomwang | 12/23 | แสดงข้อความว่า "ชำระเงินล้มเหลว กรุณาตรวจสอบข้อมูลอีกครั้ง" | |
 -----------------------------
+
 ## 5. Flow Read A Book
 
 ### User Flow
