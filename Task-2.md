@@ -52,13 +52,12 @@
 
 ### Acceptance Test
 
-| Case No.  | Case Name | Case description  | input(String()) | Expected result | Test Result |
+| Case No.  | Case Name | Case description  | click("เพิ่มในตะกร้า") | Expected result | Test Result |
 | ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- |
-| 1 | Search Book Name Success  | ค้นหาชื่อหนังสือที่ต้องการเจอ | บทเรียนรักเส้นทางหัวใจ | แสดงผลหนังสือที่ต้องการหา | Show Main |
-| 2 | Search Book Name Failed  | หาชื่อหนังสือไม่เจอ | บทเลียนักเส้นมางกัวใต | แสดงข้อความว่าไม่พบหนังสือที่ต้องการ | Show Main - "Can't find this book"|
-| 3 | Add to cart Failed  | นำหนังสือที่ต้องการเข้าตะกร้าไม่สำเร็จ |     -      | แสดงข้อความว่านำหนังสือเข้าตะกร้าไม่สำเร็จเนื่องจากคุณมีอยู่แล้ว | Show Main - "Add to cart failed" |
-| 4 | Add to cart Success   | นำหนังสือที่ต้องการเข้าตะกร้าสำเร็จ |    -      | แสดงข้อความว่านำหนังสือเข้าตะกร้าสำเร็จ | Show Main - "Add to cart Success" |
-| 5 | Select Book Success  | เลือกดูข้อมูลหนังสือที่ต้องการสำเร็จ |     -      | แสดงหน้าข้อมูลของหนังสือที่เลือก |  Show info  |
+| 1 | Add To Cart Success  | เพิ่มหนังสือลงในตะกร้าสำเร็จ | จำนวนเลขขึ้นข้างปุ่มตะกร้า | แสดงข้อความว่า "เพิ่มหนังสือในตะกร้าสำเร็จ" |   |
+| 2 | Add To Cart Failed  | เพิ่มหนังสือลงในตะกร้าไม่สำเร็จเนื่องจากมีหนังสือในตะกร้าแล้ว | จำนวนเลขข้างปุ่มตะกร้าไม่เพิ่ม | แสดงข้อความว่า "เพิ่มหนังสือในตะกร้าไม่สำเร็จเนื่องจากคุณได้เพิ่มหนังสือนี้แล้ว" | |
+| 3 | Add To Cart Failed  | เพิ่มหนังสือลงในตะกร้าไม่่สำเร็จเนื่องจากมีหนังสือในชั้นหนังสือแล้ว | จำนวนเลขข้างปุ่มตะกร้าไม่เพิ่ม | แสดงข้อความว่า "เพิ่มหนังสือในตะกร้าไม่สำเร็จเนื่องจากคุณมีหนังสือเล่มนี้แล้ว" | |
+
 ------------------------------
 ## 2. Flow Add To Wishlists
 
@@ -95,11 +94,11 @@
 ##### Database
 - __Used Attributes__ - Book
 
-### Acceptance Test
-| Case No.  | Case Name | Case description  | click("เพิ่มในตะกร้า") |  Expected result | Test Result  |
-| ------------- | ------------- |  ------------- | ------------ |  ---------- | ------- |
-| 1 | Add to Cart Success | Add to Cart Success | นำหนังสือเข้ารถเข็นสำเร็จ | จำนวนเลขขึ้นข้างปุ่มตะกร้า | แสดงข้อความว่าเพิ่มสินค้าในตะกร้าสำเร็จ | Show Book Info Page - "Add to cart Success" |
-| 2 | Add to Cart Failed  | นำหนังสือเข้ารถเข็นไม่สำเร็จเพราะมีหนังสือเล่มนี้แล้ว | จำนวนเลขข้างปุ่มตะกร้าไม่เพิ่ม | แสดงข้อความว่าเพิ่มสินค้าในตะกร้าไม่สำเร็จเนื่องจากคุณได้เพิ่มสินค้านี้ไปแล้ว | Show Book Info  Page  - "Add to cart Failed" |
+| Case No.  | Case Name | Case description  | click("เพิ่มในตะกร้า") | Expected result | Test Result |
+| ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- |
+| 1 | Add To Wishlists Success  | เพิ่มหนังสือลงใน Wishlists สำเร็จ | อิโมติคอนเปลี่ยนเป็น ♥ | แสดงข้อความว่า "เพิ่มสินค้าในตะกร้าสำเร็จ" |  
+| 2 | Add To Wishlists Failed  | เพิ่มหนังสือลงใน Wishlists ไม่สำเร็จเนื่องจากมีหนังสือในชั้นหนังสือแล้ว| อิโมติคอนเป็น ♡ เหมือนเดิม | แสดงข้อความว่า "เพิ่มสินค้าในตะกร้าไม่สำเร็จเนื่องจากคุณได้เพิ่มหนังสือนี้ไปแล้ว" |
+
 ------------------------------
 ## 3. Flow Delete From Wishlists
 
@@ -138,13 +137,9 @@
 
 ### Acceptance Test
  
-| Case No. | Case name | Case description | input(int(length=13)) | input(int(length=3)) | input(String()) | input(String(length=5)) | Expected result | Test Result
-|  :---:  | :---  | :---  | :---  | :---  | :---  | :---:  | :---  | :---  |
-| 1  | Payment Success  | ชำระเงินสำเร็จ | 1234567899 | 541 | Miss Supawee Phasuksomwang | 12/24 | แสดงข้อความว่าชำระเงินเสร็จสิ้นแล้ว | Show Main Page  - "Add purchase books to bookshelf" |
-| 2  | Payment Failed| ชำระเงินล้มเหลว CVV ไม่ถูกต้อง | 1234567899 | 502 | Miss Supawee Phasuksomwang | 12/24 | แสดงข้อความว่าชำระเงินล้มเหลว | Show Payment Page - "Payment Failed " |
-| 3  | Payment Failed| ชำระเงินล้มเหลว เลขบัตร ไม่ถูกต้อง | 1234566899 | 541 | Miss Supawee Phasuksomwang | 12/24 | แสดงข้อความว่าชำระเงินล้มเหลว | Show Payment Page - "Payment Failed " |
-| 4  | Payment Failed| ชื่อไม่ถูกต้อง | 1234567899 | 541 | Miss Supwee Phasuksomwang | 12/24 | แสดงข้อความว่าชำระเงินล้มเหลว | Show Payment Page - "Payment Failed " |
-| 5  | Payment Failed| ปีหมดอายุไม่ถูกต้อง | 1234567899 | 541 | Miss Supawee Phasuksomwang | 12/23 | แสดงข้อความว่าชำระเงินล้มเหลว | Show Payment Page - "Payment Failed " |
+| Case No.  | Case Name | Case description  | click("เพิ่มในตะกร้า") | Expected result | Test Result |
+| ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- |
+| 1 | Delete From Wishlists Success  | ลบหนังสือใน Wishlists สำเร็จ | หนังสือถูกลบออกจาก Wishlists | หนังสือที่ต้องการลบถูกลบออกจาก Wishlists |  
 
 -------------------------------
 ## 4. Flow Payment
