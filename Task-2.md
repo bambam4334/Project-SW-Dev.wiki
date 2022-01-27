@@ -139,8 +139,7 @@
  
 | Case No.  | Case Name | Case description  | click("เพิ่มในตะกร้า") | Expected result | Test Result |
 | ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- |
-| 1 | Delete From Wishlists Success  | ลบหนังสือใน Wishlists สำเร็จ | หนังสือถูกลบออกจาก Wishlists | หนังสือที่ต้องการลบถูกลบออกจาก Wishlists |  
-
+| 1 | Delete From Wishlists Success  | ลบหนังสือใน Wishlists สำเร็จ | หนังสือถูกลบออกจาก Wishlists | หนังสือที่ต้องการลบถูกลบออกจาก Wishlists | |
 -------------------------------
 ## 4. Flow Payment
 
