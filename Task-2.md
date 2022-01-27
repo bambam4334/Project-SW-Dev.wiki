@@ -224,13 +224,12 @@
 
 ### Acceptance Test
 
-| Case No.  | Case Name | Case description  | input(String()) | Expected result | Test result  |
-| ------------- | ------------- |  ------------- | ------------ | ---------| -----------|
-| 1 | Search Book Name Success |  ค้นหาชื่อหนังสือที่ต้องการเจอ | มหาเวทย์ผนึกมาร เล่ม 1 | แสดงผลหนังสือที่ต้องการหา   |Show Wishlist Page |
-| 2 | Search Book Name Failed   | ค้นหาชื่อหนังสือที่ต้องการไม่เจอเพราะไม่มีใน Wishlist | มหาเวฎผนึกฒ์มาณ |  แสดงข้อความว่าไม่พบหนังสือที่ต้องการ | Show Wishlist Page - "Can't find this book."  |
-| 3 | Search Book Name Failed   | ค้นหาชื่อหนังสือที่ต้องการไม่เจอเพราะไม่มีใน Wishlist | มหาเวทย์ผนึกมาร เล่ม 5 |  แสดงข้อความว่าไม่มีหนังสือที่คุณต้องการ | Show Wishlist Page  - "Can't find this book."   |
-
+| Case No.  | Case Name | Case description  | click("อ่านอีกครั้ง") | Expected result | Test Result |
+| ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- |
+| 1 | Access To Read Success | สามารถเข้ากดอ่านหนังสือได้สำเร็จ | เข้าไปสู่อ่านหนังสือตามที่ต้องการ | แสดงเนื้อหาภายในเล่ม | |
+| 2 | Access To Read Failed | ไม่สามารถกดเข้าอ่านหนังสือได้เนื่องจากเวลาเช่าหนังสือหมดอายุพอดี | ไม่สามารถเข้าสู่หน้าอ่านหนังสือได้ | แสดงข้อความว่า "หนังสือที่ได้ทำการเช่าของคุณหมดอายุแล้ว" | |
 ------------------------------
+
 ## 6. Flow Search Book
 
 ### User Flow
@@ -265,8 +264,13 @@
 ##### Main Database
 <img src="https://i.ibb.co/q7HQ27N/DBBB.png" data-canonical-src="https://i.ibb.co/q7HQ27N/DBBB.png" width="750" height="400"/>
 
+### Acceptance Test
 
----------------------------------
+| Case No.  | Case Name | Case description  | input(String(length=255)) | Expected result | Test Result |
+| ------------- | ------------- |  ------------- | ------------ | ------------ | ----------- |
+| 1 | Search Book Name Success | ค้นหาชื่อหนังสือที่ต้องการเจอ | ดาบพิฆาตอสูร | แสดงผลหนังสือที่ต้องการหา | |
+| 2 | Search Book Name Failed | ค้นหาชื่อหนังสือที่ต้องการไม่เจอ | ดาบพิฆาตอสูร |แสดงข้อความว่า "ไม่พบหนังสือที่ต้องการ" | |
+------------------------------
 
 ## 7. Flow View Book Info
 
