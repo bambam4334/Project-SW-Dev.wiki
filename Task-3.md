@@ -14,10 +14,10 @@
      7. ต้องทำให้ในทีมอ่านแล้วเข้าใจว่ามีการเปลียนแปลงอะไรไป เปลี่ยนทำไม
 
 ## การใช้งาน Commit Message ของทีม
-| Commit Type  | Pattern  | Description  | 
-| ------------- | ------------- |  ------------- | 
-| feat |   |  | 
-| fix |   |  |
+| Commit Type  | Pattern  | Description  | Example |
+| ------------- | ------------- |  ------------- | ------------- |
+| feat | add (feature) (description) (commit no.)  | เมื่อบุคคลภายในทีมมีการเพิ่ม Feature ใหม่ (เพิ่มระบบแสดงความคิดเห็นต่อหนังสือที่อ่าน) | add search bar to search specific books (#00001) |
+| fix |  fix (description) (commit no.)  | เมื่อบุคคลภายในทีมมีการแก้ไข Bug ที่เกิดขึ้น (แก้ไขการแสดงหนังสือที่ไม่เกี่ยวข้อง ขณะใช้ระบบค้นหาหนังสือ) |  fix a bug causes a book to appear more than one (#00002) |
 | docs |   |  | 
 | refactor |   |  | 
 | perf |   |  |
