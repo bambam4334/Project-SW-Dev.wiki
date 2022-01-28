@@ -32,13 +32,21 @@
   คือการทำงานแบ่งแยกย่อยออกมาจากโค้ดหลักเพื่อเวลาเพิ่มฟังก์ชันการทำงานต่างๆ 
   จะได้ไม่ต้องกระทบกับโค้ดที่ใช้งานไปแล้ว
 
-# การเปิด Pull Request
+## Working Process
+- Fork งานจาก Repository ไปที่ Github ของตน
+- Clone านจาก Repository ของตน ไปที่ Local Machine ด้วยคำสั่ง git clone
+- ใช้คำสั่ง git commit เพื่อ push ไปที่ Repository หลักของงาน
+
+## Branch Strategy
+- Trunk Branch -> Branch หลักสำหรับการ Release งานสู่ Public
+- Development Branch -> Branch สำหรับการทดสอบการทำงานจาก Feature Branch ก่อนมีการ Merge เข้ากับ Trunk Branch
+- Feature Branch -> Branch สำหรับการทดสอบการทำงาน Feature ในแต่ละส่วนก่อนมีการ Merge เข้ากับ Development Branch
+- Hotfix Branch -> Branch สำหรับการแก้ไขงานเล็กๆ ที่เกิดขึ้นในช่วงเวลาหนึ่ง
+
+## การเปิด Pull Request
 | ข้อกำหนดที่ถูกต้อง  | ข้อกำหนดที่ไม่ถูกต้อง |
 | ------------- | ------------- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Feature -> Development -> Trunk | |
+| Commit Message ต้องรวบรัด และอ่านเข้าใจได้ในทันที | |
+| Pull Request จะถูก Merge โดยหัวหน้างานเท่านั้น | |
      
