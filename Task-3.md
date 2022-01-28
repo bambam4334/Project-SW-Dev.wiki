@@ -25,7 +25,7 @@
 | test | (action) (description) (commit no.)  |  เมื่อบุคคลภายในทีมมีการเพิ่ม Testcase ภายในระบบ (เพิ่มการตรวจสอบ Credit Card ที่ถูกต้อง) | fix tests (#00007) |
 | build | (type) (action) (package) (commit no.)  | เมื่อบุคคลภายในทีมมีการ Build (ใช้คำสั่ง npm หรือมีการเพิ่ม External Dependencies) | npm update fsevents to 1.0.14 (#00008) |
 | chore | (action) (description) (commit no.)  | เมื่อบุคคลภายในทีมมีการแก้ไขไฟล์ที่ไม่เกี่ยวของกับ Source Files หรือ Test Files (แก้ไข .Gitignore)|edit gitignore (#00009) |
-| revert | revert to from (commit no.) to (commit no.)  | เมื่อบุคคลภายในทีมมีการย้อน Commit กลับไปเป็น Version กอนหน้า | revert to from (#00010) to (#00009)  |
+| revert | revert to from (commit no.) to (commit no.)  | เมื่อบุคคลภายในทีมมีการย้อน Commit กลับไปเป็น Version ก่อนหน้า | revert to from (#00010) to (#00009)  |
 
 # Branch
 
