@@ -11,7 +11,8 @@
 | <img src="https://i.ibb.co/Ny5m993/5.jpg" width="150" height="150">   | นางสาวสุปวีณ์ ผาสุกสมหวัง 62070205  |
 | <img src="https://i.ibb.co/GpSxrsq/6.jpg" width="150" height="150">   | นางสาวสุภิญญา เครือสุคนธ์ 62070207 |
 
-
+## Our Jira Software
+__[Jira Software](https://62070095.atlassian.net/jira/software/projects/PMT/boards/1)__
 
 ## Table of Contents
 *   __[Task 1](https://github.com/bambam4334/Project-SW-Dev/wiki/Task-1)__
