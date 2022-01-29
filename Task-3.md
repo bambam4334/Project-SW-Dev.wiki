@@ -46,7 +46,7 @@
 ## การเปิด Pull Request
 | ข้อกำหนดที่ถูกต้อง  | ข้อกำหนดที่ไม่ถูกต้อง |
 | ------------- | ------------- |
-| Feature -> Development -> Trunk | |
-| Commit Message ต้องรวบรัด และอ่านเข้าใจได้ในทันที | |
-| Pull Request จะถูก Merge โดยหัวหน้างานเท่านั้น | |
+| Feature -> Development -> Trunk | Feature -> Trunk |
+| Commit Message ต้องรวบรัด และอ่านเข้าใจได้ในทันที | ผู้ส่ง Pull Request ไม่สามารถทำการ Merge Branch ด้วยตนเองได้ |
+| Pull Request จะถูก Merge โดยหัวหน้างานเท่านั้น | ต้องได้รับการรับรอง Pull Request จากหัวหน้างานเท่านั้น |
      
