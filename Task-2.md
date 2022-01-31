@@ -1,5 +1,5 @@
 # Read like a Book
-    คือเว็บสำหรับเช่าหนังสือออนไลน์ให้ผู้ใช้สามารถเช่าอ่านหนังสือในรูปแบบ e-Book โดยมีหน้าหลักๆ 6 หน้าดังนี้
+    คือเว็บสำหรับเช่าหนังสือออนไลน์ให้ผู้ใช้สามารถเช่าอ่านหนังสือในรูปแบบ e-Book โดยมี Flow ทั้งหมดดังนี้
 1. Flow Add Book To A Cart
 2. Flow Add From Wishlists
 3. Flow Delete From Wishlists
