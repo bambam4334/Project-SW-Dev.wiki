@@ -14,4 +14,4 @@
 | chore | (action) (description) (commit no.)  | เมื่อบุคคลภายในทีมมีการแก้ไขไฟล์ที่ไม่เกี่ยวของกับ Source Files หรือ Test Files (แก้ไข .Gitignore)|edit gitignore (#00009) |
 | revert | revert to from (commit no.) to (commit no.)  | เมื่อบุคคลภายในทีมมีการย้อน Commit กลับไปเป็น Version ก่อนหน้า | revert to from (#00010) to (#00009)  |
 
-## Commit Type ที่ต้องการให้ทีมเรานำมาใช้งานจริง 
+## Server ที่ต้องการ Deploy อยู่ที่ใด 
