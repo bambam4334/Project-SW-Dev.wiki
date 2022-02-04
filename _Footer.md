@@ -1,5 +1,4 @@
 ## Commit Type ที่คิดว่าจะนำมาใช้เป็นส่วนมาก
-## การใช้งาน Commit Message ของทีม
 | Commit Type  | Pattern  | Description  | Example |
 | ------------- | ------------- |  ------------- | ------------- |
 | feat | add (feature) (description) (commit no.)  | เมื่อบุคคลภายในทีมมีการเพิ่ม Feature ใหม่ (เพิ่มระบบแสดงความคิดเห็นต่อหนังสือที่อ่าน) | add search bar to search specific books (#00001) |
