@@ -15,3 +15,4 @@
 | revert | revert to from (commit no.) to (commit no.)  | เมื่อบุคคลภายในทีมมีการย้อน Commit กลับไปเป็น Version ก่อนหน้า | revert to from (#00010) to (#00009)  |
 
 ## Server ที่ต้องการ Deploy อยู่ที่ใด 
+   ใช้ Heroku ในการ Deploy
