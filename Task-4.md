@@ -16,3 +16,5 @@
 
 ## Server ที่ต้องการ Deploy อยู่ที่ใด 
    ใช้ Heroku ในการ Deploy
+
+## วิธีการ Deploy เว็บไซต์ลง Heroku
