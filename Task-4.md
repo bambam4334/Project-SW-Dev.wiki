@@ -55,12 +55,12 @@ $ git commit -m "Initial Project"
 > $ git push <heroku-git-url> master
 ซึ่ง heroku-git-url ก็ได้มาหลังจากเราสั่ง $ heroku create
 
-แทรก 1 รูป
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/7.png?raw=true" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/7.png?raw=true" width="800" height="400"/>
 
 * เมื่อ push ขึ้นไปเสร็จแล้วก็จะขึ้งหน้าต่าง ดังรูป
 
-แทรก 1 รูป 
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/3.png?raw=true" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/3.png?raw=true" width="800" height="400"/>
 
 * เมื่อสำเร็จแล้วจะสามารถ request ไปที่ heroku app ของเราได้
 
-แทรก 1 รูป
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/5.png?raw=true" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/5.png?raw=true" width="800" height="400"/>
