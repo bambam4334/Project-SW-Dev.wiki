@@ -27,7 +27,7 @@
 
 * ต้องทำการติดตั้ง Heroku CLI และยังไม่ได้ $ heroku login
 
-แทรก 2 รูป
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/6.png?raw=true" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/6.png?raw=true" width="800" height="400"/>
 
 * จากนั้น ถ้า Project ใครยังไม่เป็น Repository (.git) จะต้องสร้างขึ้นมาก่อน โดย
 
