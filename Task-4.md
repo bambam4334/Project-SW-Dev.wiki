@@ -33,9 +33,9 @@
 
 * จากนั้น ถ้า Project ใครยังไม่เป็น Repository (.git) จะต้องสร้างขึ้นมาก่อน โดย
 
-$ git init
-$ git add .
-$ git commit -m "Initial Project"
+> $ git init
+> $ git add .
+> $ git commit -m "Initial Project"
 
 * หรือสามารถทำอีกวิธีหนึ่งโดยการสร้าง และ commit ด้วย Git Client 
 
@@ -53,7 +53,7 @@ $ git commit -m "Initial Project"
 
 * หลังจากนั้นให้กลับไป ที่ Terminal ของเรา ทำการ push ขึ้นไป
 > $ git push <heroku-git-url> master
-ซึ่ง heroku-git-url ก็ได้มาหลังจากเราสั่ง $ heroku create
+> ซึ่ง heroku-git-url ก็ได้มาหลังจากเราสั่ง $ heroku create
 
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/7.png?raw=true" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/7.png?raw=true" width="800" height="400"/>
 
