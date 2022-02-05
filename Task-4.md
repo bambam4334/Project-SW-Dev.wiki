@@ -41,7 +41,7 @@ $ git commit -m "Initial Project"
 
 * จากนั้น สร้าง heroku app ด้วยคำสั่ง $ heroku create แล้วเราก็จะได้ ชื่อ Heroku app และ Heroku app url 
 
-แทรก1รูป
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/1.png?raw=true" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/1.png?raw=true" width="800" height="400"/>
 
 * หลังจากนั้นให้เข้าไปดูใน Heroku Dashboard (https://dashboard.heroku.com/apps) ก็จะเจอ Heroku
 
