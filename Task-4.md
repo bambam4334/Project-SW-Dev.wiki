@@ -18,3 +18,4 @@
    ใช้ Heroku ในการ Deploy
 
 ## วิธีการ Deploy เว็บไซต์ลง Heroku
+   https://www.youtube.com/watch?v=3WNm7mFWmug
