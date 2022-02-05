@@ -31,9 +31,31 @@
 
 * จากนั้น ถ้า Project ใครยังไม่เป็น Repository (.git) จะต้องสร้างขึ้นมาก่อน โดย
 > $ git init
-> $ git add .
-> $ git commit -m "Initial Project"
+  $ git add .
+  $ git commit -m "Initial Project"
 
 * หรือสามารถทำอีกวิธีหนึ่งโดยการสร้าง และ commit ด้วย Git Client 
 
 * จากนั้น สร้าง heroku app ด้วยคำสั่ง $ heroku create แล้วเราก็จะได้ ชื่อ Heroku app และ Heroku app url 
+
+แทรก1รูป
+
+* หลังจากนั้นให้เข้าไปดูใน Heroku Dashboard (https://dashboard.heroku.com/apps) ก็จะเจอ Heroku
+
+และเมื่อเข้าไปใน url ที่ได้จาก $ heroku create ก็จะขึ้นหน้าต่าง ดังรูป ( ยังไม่ได้ push ขึ้นไปบน Heroku Remote )
+
+แทรก 1 รูป
+
+* หลังจากนั้นให้กลับไป ที่ Terminal ของเรา ทำการ push ขึ้นไป
+> $ git push <heroku-git-url> master
+ซึ่ง heroku-git-url ก็ได้มาหลังจากเราสั่ง $ heroku create
+
+แทรก 1 รูป
+
+* เมื่อ push ขึ้นไปเสร็จแล้วก็จะขึ้งหน้าต่าง ดังรูป
+
+แทรก 1 รูป 
+
+* เมื่อสำเร็จแล้วจะสามารถ request ไปที่ heroku app ของเราได้
+
+แทรก 1 รูป
