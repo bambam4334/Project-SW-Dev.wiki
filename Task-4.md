@@ -45,6 +45,8 @@ $ git commit -m "Initial Project"
 
 * หลังจากนั้นให้เข้าไปดูใน Heroku Dashboard (https://dashboard.heroku.com/apps) ก็จะเจอ Heroku
 
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/2.png?raw=true" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/2.png?raw=true" width="800" height="400"/>
+
 และเมื่อเข้าไปใน url ที่ได้จาก $ heroku create ก็จะขึ้นหน้าต่าง ดังรูป ( ยังไม่ได้ push ขึ้นไปบน Heroku Remote )
 
 แทรก 1 รูป
