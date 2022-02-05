@@ -18,4 +18,6 @@
    ใช้ Heroku ในการ Deploy
 
 ## วิธีการ Deploy เว็บไซต์ลง Heroku
-   https://www.youtube.com/watch?v=3WNm7mFWmug
+   1.สร้าง Procfile ใน Repository ใส่ web: node <your-app-name>.js
+   2.กำหนด port ใน app.js เป็น process.env.PORT เพื่อให้ Heroku สามารถกำหนด port ได้ หรือ ถ้าไม่มีให้ใช้ตามที่เรากำหนด 
+   3.ไฟล์ .env ในที่นี้บางโปรเจคอาจจะมีอยู่แล้ว แต่ถ้าหากโปรเจคไหนยังไม่มีก็สามารถสร้างเองได้ 
