@@ -30,7 +30,7 @@
 แทรก 2 รูป
 
 * จากนั้น ถ้า Project ใครยังไม่เป็น Repository (.git) จะต้องสร้างขึ้นมาก่อน โดย
-> $ git init
+  $ git init
   $ git add .
   $ git commit -m "Initial Project"
 
