@@ -24,3 +24,16 @@
    3. ไฟล์ .env ในที่นี้บางโปรเจคอาจจะมีอยู่แล้ว แต่ถ้าหากโปรเจคไหนยังไม่มีก็สามารถสร้างเองได้ 
 
 * ต้องทดสอบว่า Project นี้ ยังสามารถทำงานที่ Local ได้ตามปกติ และ Heroku ได้ สามารถทดสอบได้ด้วยคำสั่ง $ heroku local web
+
+* ต้องทำการติดตั้ง Heroku CLI และยังไม่ได้ $ heroku login
+
+แทรก 2 รูป
+
+* จากนั้น ถ้า Project ใครยังไม่เป็น Repository (.git) จะต้องสร้างขึ้นมาก่อน โดย
+$ git init
+$ git add .
+$ git commit -m "Initial Project"
+
+* หรือสามารถทำอีกวิธีหนึ่งโดยการสร้าง และ commit ด้วย Git Client 
+
+* จากนั้น สร้าง heroku app ด้วยคำสั่ง $ heroku create แล้วเราก็จะได้ ชื่อ Heroku app และ Heroku app url 
