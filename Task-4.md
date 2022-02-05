@@ -49,7 +49,7 @@ $ git commit -m "Initial Project"
 
 และเมื่อเข้าไปใน url ที่ได้จาก $ heroku create ก็จะขึ้นหน้าต่าง ดังรูป ( ยังไม่ได้ push ขึ้นไปบน Heroku Remote )
 
-แทรก 1 รูป
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/4.png?raw=true" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/4.png?raw=true" width="800" height="400"/>
 
 * หลังจากนั้นให้กลับไป ที่ Terminal ของเรา ทำการ push ขึ้นไป
 > $ git push <heroku-git-url> master
