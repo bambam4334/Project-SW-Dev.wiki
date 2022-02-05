@@ -32,9 +32,7 @@
 * จากนั้น ถ้า Project ใครยังไม่เป็น Repository (.git) จะต้องสร้างขึ้นมาก่อน โดย
 
 $ git init
-* 
 $ git add .
-* 
 $ git commit -m "Initial Project"
 
 * หรือสามารถทำอีกวิธีหนึ่งโดยการสร้าง และ commit ด้วย Git Client 
