@@ -34,7 +34,7 @@
 
 ## Working Process
 - Fork งานจาก Repository ไปที่ Github ของตน
-- Clone านจาก Repository ของตน ไปที่ Local Machine ด้วยคำสั่ง git clone
+- Clone งานจาก Repository ของตน ไปที่ Local Machine ด้วยคำสั่ง git clone
 - ใช้คำสั่ง git commit เพื่อ push ไปที่ Repository หลักของงาน
 
 ## Branch Strategy
