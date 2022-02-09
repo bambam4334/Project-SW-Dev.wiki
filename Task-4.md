@@ -96,17 +96,19 @@
 * เมื่อสำเร็จแล้วจะสามารถ request ไปที่ heroku app ของเราได้
 
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/5.png?raw=true" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/5.png?raw=true" width="800" height="400"/>
-## Pull Request
-1.ดูว่า Code มีสิ่งที่ไม่จำเป็นขึ้นไปหรือไม่
-2.เช็คความเรียบร้อยของงานว่ามีความถูกต้องหรือไม่ 
-3.แนะนำการเขียน Code แบบที่ถูกต้อง 
-4.ยิงคำถามถึง Reviewers ในบางครั้งเราก็ไม่มั่นใจว่า Function ที่เราเขียนขึ้นมานั้นดีไหม
-5.ตรวจสอบทิศทางการเขียน Code ว่าถูกต้องตามมาตรฐานของทีมหรือ เขียน Code เหมือนคนในทีมหรือไม่ 6.ช่วยการ Run test ที่อยู่บน CI 
-****** แปะต่อจากคำว่าเช่น******
+
+# Pull Request
+
+1. ดูว่า Code มีสิ่งที่ไม่จำเป็นขึ้นไปหรือไม่
+2. เช็คความเรียบร้อยของงานว่ามีความถูกต้องหรือไม่ 
+3. แนะนำการเขียน Code แบบที่ถูกต้อง 
+4. ยิงคำถามถึง Reviewers ในบางครั้งเราก็ไม่มั่นใจว่า Function ที่เราเขียนขึ้นมานั้นดีไหม
+5. ตรวจสอบทิศทางการเขียน Code ว่าถูกต้องตามมาตรฐานของทีมหรือ เขียน Code เหมือนคนในทีมหรือไม่ 
+6. ช่วยการ Run test ที่อยู่บน CI 
 
 <img src="https://miro.medium.com/max/1400/1*niyjCawZDfu5IJAExOn7Bg.png" width="800" height="400"/>
 
-## Pull Request
+## วิธีการทำ Pull Request
 
 1. เลือกแท็บ "Pull Request" จะอยู่ตามแถบเมนูด้านบนของหน้าพื้นที่เก็บข้อมูลของคุณ
 
@@ -128,7 +130,7 @@
 
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/pull%20request/5.png?raw=true" width="800" height="400"/><br>
 
-## Merge 
+## วิธีการทำ Merge 
 
 1. เลือก "Merge Pull Request" ปุ่มจะปรากฏที่ด้านล่างขวาเมื่อสร้างpull requestสำเร็จแล้ว
 
