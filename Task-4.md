@@ -106,25 +106,33 @@
 
 <img src="https://miro.medium.com/max/1400/1*niyjCawZDfu5IJAExOn7Bg.png" width="800" height="400"/>
 
-## วิธีการทำ Pull Request
+## Pull Request
+
+1. เลือกแท็บ "Pull Request" จะอยู่ตามแถบเมนูด้านบนของหน้าพื้นที่เก็บข้อมูลของคุณ
 
 <img src="https://www.wikihow.com/images/thumb/8/8e/Create-a-Pull-Request-on-Github-Step-8.jpg/v4-460px-Create-a-Pull-Request-on-Github-Step-8.jpg" width="800" height="400"/><br>
-1.คลิกแท็บ "pull request" จะอยู่ตามแถบเมนูด้านบนของหน้าพื้นที่เก็บข้อมูลของคุณ
+
+2. เลือก Branch ที่คุณสร้างจากรายการ จะแสดงการเปลี่ยนแปลงที่คุณทำเทียบกับเนื้อหาต้นฉบับในbranch หลัก
 
 <img src="https://www.wikihow.com/images/thumb/8/88/Create-a-Pull-Request-on-Github-Step-9.jpg/v4-460px-Create-a-Pull-Request-on-Github-Step-9.jpg" width="800" height="400"/><br>
-2.เลือก Branch ที่คุณสร้างจากรายการ จะแสดงการเปลี่ยนแปลงที่คุณทำเทียบกับเนื้อหาต้นฉบับในbranch หลัก
- 
+
+3. เลือก "Create Pull Request" เมื่อพอใจกับการเปลี่ยนแปลงแล้ว 
+
 <img src="https://www.wikihow.com/images/thumb/f/f3/Create-a-Pull-Request-on-Github-Step-10.jpg/v4-460px-Create-a-Pull-Request-on-Github-Step-10.jpg" width="800" height="400"/><br>
-3.คลิก "Create Pull Request" เมื่อพอใจกับการเปลี่ยนแปลงแล้ว
+
+4. ป้อนชื่อ / คำอธิบายpull request กรอกข้อมูลคำอธิบายสั้น ๆ เกี่ยวกับการเปลี่ยนแปลงที่ทำกับผู้ทำงานร่วมกันกับคนในทีม
 
 <img src="https://www.wikihow.com/images/thumb/3/37/Create-a-Pull-Request-on-Github-Step-11.jpg/v4-460px-Create-a-Pull-Request-on-Github-Step-11.jpg" width="800" height="400"/><br>
-4.ป้อนชื่อ / คำอธิบายpull request กรอกข้อมูลคำอธิบายสั้น ๆ เกี่ยวกับการเปลี่ยนแปลงที่ทำกับผู้ทำงานร่วมกันกับคนในทีม
+
+5. เลือก "Create Pull Request" 
 
 <img src="https://www.wikihow.com/images/thumb/a/ab/Create-a-Pull-Request-on-Github-Step-12.jpg/v4-460px-Create-a-Pull-Request-on-Github-Step-12.jpg" width="800" height="400"/><br>
-5.คลิก "Create Pull Request" 
 
-## ขั้นตอนการทำ Merge 
+## Merge 
+
+1. เลือก "Merge Pull Request" ปุ่มจะปรากฏที่ด้านล่างขวาเมื่อสร้างpull requestสำเร็จแล้ว
+
 <img src="https://www.wikihow.com/images/thumb/d/da/Create-a-Pull-Request-on-Github-Step-13.jpg/v4-460px-Create-a-Pull-Request-on-Github-Step-13.jpg" width="800" height="400"/><br>
-1.คลิก "merge pull request" ปุ่มจะปรากฏที่ด้านล่างขวาเมื่อสร้างpull requestสำเร็จแล้ว
+2. เลือก "Confirm Merge"
+
 <img src="https://www.wikihow.com/images/thumb/9/93/Create-a-Pull-Request-on-Github-Step-14.jpg/v4-460px-Create-a-Pull-Request-on-Github-Step-14.jpg" width="800" height="400"/><br>
-2.คลิก "confirm merge"
