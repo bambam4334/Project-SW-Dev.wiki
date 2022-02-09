@@ -29,7 +29,7 @@
 ##### Database
 - __Used Attributes__ : UserPoint
 
-# Commit Message ที่ทีมเลือกใช้ 
+# Commit Message Format
 
 ## Commit Type ที่ต้องการให้ทีมเรานำมาใช้งานจริง 
 | Commit Type  | Pattern  | Description  | Example |
@@ -45,7 +45,7 @@
 | chore | (action) (description) (commit no.)  | เมื่อบุคคลภายในทีมมีการแก้ไขไฟล์ที่ไม่เกี่ยวของกับ Source Files หรือ Test Files (แก้ไข .Gitignore)|edit gitignore (#00009) |
 | revert | revert to from (commit no.) to (commit no.)  | เมื่อบุคคลภายในทีมมีการย้อน Commit กลับไปเป็น Version ก่อนหน้า | revert to from (#00010) to (#00009)  |
 
-## Server ที่ต้องการ Deploy อยู่ที่ใด 
+# Deployment on Target Server 
    ใช้ Heroku ในการ Deploy
 
 ## วิธีการ Deploy เว็บไซต์ลง Heroku
