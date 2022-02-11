@@ -1,3 +1,17 @@
+# User Flow 
+### Use Star Point For Exchange
+
+<img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/Kill%20feature%20pic/user%20flow%20killer%20.png" data-canonical-src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/Kill%20feature%20pic/user%20flow%20killer%20.png" width="750" height="200"/>
+
+- __User Flow Details__
+1. เมื่อเข้าสู่หน้า Main Page แล้วจะทำการกดไปที่หน้าโปรไฟล์หลัก 
+2. จากนั้นเมื่อเข้าสู่หน้าโปรไฟล์หลักแล้วก็จะสามารถเช็คคะแนนปัจจุบันของผู้ใช้
+ในขณะนั้นได้
+3. ในหน้าโปรไฟล์จะมีปุ่มที่สามารถพาเข้าไปสู่หน้าแลกรางวัลได้
+4. ในขั้นตอนการแลกรางวัลนั้นให้ผู้ใช้กดปุ่มแลกของรางวัลที่ card หลังจากนั้นผู้ใช้จะได้รับ
+pop-up ยืนยันการแลกรางวัลหากคะแนนไม่เพียงพอจะ Alert เพื่อเตือนผู้ใช้งานว่าคะแนนไม่เพียงพอ
+5. หลังจากผู้ใช้งานแลกของรางวัลเสร็จแล้วจะพาผู้ใช้กลับสู่หน้า User Profile
+
 # Commit Message Format
 
 ## Commit Type ที่ต้องการให้ทีมเรานำมาใช้งานจริง 
