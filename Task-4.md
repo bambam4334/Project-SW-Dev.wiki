@@ -1,34 +1,3 @@
-## Flow use star point for discount
-
-##### User Flow
-<img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/Kill%20feature%20pic/star%20dis.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/week%204%20tang/2.png?raw=true" width="700" height="300"/>
-
-##### Acceptance Test
-     Flow use star point for discount
-| Case No.  | Case Name | Case description  | click switch | Expected result 
-| ------------- | ------------- |  ------------- | ------------ | ------------ | 
-| 1 | use star point for discount success | กดใช้ดาวเพื่อรับส่วนลดสำเร็จ | ปุ่มสวิทซ์เปลี่ยนเป็นสีน้ำเงินวงกลมอยู่ด้านขาว | แจ้งยอดชำระที่ผ่านการหักส่วนลด |   
-| 2 | use star point for discount failed | กดใช้ดาวเพื่อรับส่วนลดไม่สำเร็จเนื่องจากไม่มีดาวสะสม	| ปุ่มสวิทซ์แสดงสีเทาวงกลมอยู่ด้านซ้าย | แสดงข้อความ"ไม่สามารถใช้ดาวในคำสั่งนี้ได้"|
-
-##### Database
- 
-- __Used Attributes__ : UserPoint
- 
-## Flow Use Star Point for Exchange
-
-##### User Flow
-<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/Kill%20feature%20pic/star%20ex.png?raw=true" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/Kill%20feature%20pic/star%20ex.png?raw=true" width="780" height="300"/>
-
-##### Acceptance Test
-     Flow use star point for exchange
-| Case No.  | Case Name | Case description  | click("แลกรางวัล") | Expected result 
-| ------------- | ------------- |  ------------- | ------------ | ------------ | 
-| 1 |Flow use star point for exchange success | ทำการแลกของราววัลสำเร็จ | ดาวของฉันถูกหักตามจำนวนดาวที่ต้องใช้ | แสดงหน้ากรอกที่อยู่เพื่อรับรางวัล |  
-
- 
-##### Database
-- __Used Attributes__ : UserPoint
-
 # Commit Message Format
 
 ## Commit Type ที่ต้องการให้ทีมเรานำมาใช้งานจริง 
