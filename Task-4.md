@@ -156,6 +156,13 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
          }
   ---
 
+# Database
+
+| Table Name | name | type  | Required | Unique |
+| ------------- | ------------- |  ------------- |  :-------------: |  :-------------: |
+| Reward_History |`redeem_id`<br/>`user_id`<br/>`reward_id`<br/>`time_exchange`| `ObjectId` <br/>`ObjectId`<br/>`ObjectId`<br/>`ObjectId`<br/>| ✔︎<br/>✔︎<br/>✔︎<br/><br/> |✔︎<br/><br/><br/><br/>|   
+| Reward | `reward_id`<br/>`reward_name`<br/>`reward_price`<br/>`reward_img`<br/>`reward_stock`|`ObjectId` <br/>`String`<br/>`String`<br/>`String`<br/>`String`| ✔︎<br/><br/><br/><br/><br/>| ✔︎<br/><br/><br/><br/><br/> | 
+
 
 # Commit Message Format
 
