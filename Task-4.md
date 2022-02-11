@@ -22,6 +22,50 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
 | 1 |Flow use star point for exchange success | ทำการแลกของราววัลสำเร็จ | คลิกปุ่มแลกราววัลที่สีเข้ม (Opacity 100%)| alert "ของรางวัลจะถูกส่งตามที่อยู่ที่ทำการลงทะเบียนไว้" | ทำการแลกของรางวัลสำเร็จ |  
 | 2 |Flow use star point for exchange failed | ไม่สามารถแลกของรางวัลได้เนื่องจากกดเลือกสินค้าที่ใช้ดาวมากกว่าดาวที่มี | คลิกปุ่มแลกราววัลที่สีจาง (Opacity 50%) | alert "ไม่สามารถทำการแลกรางวัลได้เนื่องจากจำนวนดาวไม่เพียงพอ" | ทำการแลกของรางวัลไม่สำเร็จ |
 
+#Backend
+## API List
+    
+| Page  | API Name | 
+| :-------------: | ------------- |  
+|Main Page | getAllBooks |   
+| User Profile Page | getUserInfo |  
+| Reward Page |getUserPoint <br /> getAllRewardInfo <br /> addUserPoint <br /> removeUserPoint <br /> createHistoryInfo|  
+| Reward History Page | getHistoryInfo <br />  getRewardInfoById |  
+---
+### Main Page
+
+##### getAllBooks
+   - Endpoint `GET /book`
+   - Response
+       
+         [
+          {
+			"id": "9786164471955",
+			"name": "RADIATION HOUSE VOL.1",
+			"price": "70.00",
+			"publisher": "Luckpim",
+			"author": ["Tomohiro Yokomaku", "Taishi Mori"],
+			"cover_img": "",
+			"synopsis": "",
+			"story": ""
+          }
+         ]
+ ---
+### User Profile Page
+
+##### getUserInfo
+   - Endpoint `GET /userinfo`
+   - Header `Authorization : Bearer Token`
+   - Response
+       
+         {
+           "name": "ธิติวุธ",
+           "lastname": "สุขอารมณ์",
+           "user_address": "",
+           "email": "62070093@it.kmitl.ac.th"
+         }
+---
+
 
 # Commit Message Format
 
