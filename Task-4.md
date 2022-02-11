@@ -65,7 +65,69 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
            "email": "62070093@it.kmitl.ac.th"
          }
 ---
+### Reward Page
 
+**getUserPoint**
+   - Endpoint `GET /userpoint`
+   - Header `Authorization : Bearer Token`
+   - Response
+       
+         {
+           "point": "200"
+         }
+**getAllRewardInfo**
+   - Endpoint `GET /reward`
+   - Response
+       
+         [
+          {
+			"id": "10",
+			"name": "Iphone X",
+			"price": "1000",
+			"cover_img": "",
+			"in_stock": "5"
+          }
+         ]
+         
+  **addUserPoint**
+   - Endpoint `POST /point`
+   - Header `Authorization : Bearer Token`
+   - Request 
+         
+         body
+         {
+           "point": "20"
+         }
+   - Response
+         
+         200 OK
+   
+   **removeUserPoint**
+   - Endpoint `DELETE /point`
+   - Header `Authorization : Bearer Token`
+   - Request 
+         
+         body
+         {
+           "point": "20"
+         }
+   - Response
+         
+         200 OK
+**createHistoryInfo**
+   - Endpoint `POST /rewardhistory`
+   - Header `Authorization : Bearer Token`
+   - Request 
+    
+         body
+         {
+           "reward_id": "10",
+           "time": "Wed Feb 09 2022 17:13:27 GMT+0700"
+         }
+   - Response
+         
+         200 OK
+  ---
 
 # Commit Message Format
 
