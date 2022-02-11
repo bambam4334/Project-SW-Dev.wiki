@@ -129,6 +129,34 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
          200 OK
   ---
 
+### Reward History Page
+
+**getHistoryInfo**
+   - Endpoint `GET /rewardhistory`
+   - Header `Authorization : Bearer Token`
+   - Response
+       
+         [
+          {
+			"name" "Iphone X":,
+			"price": "1000",
+			"time_exchange": "Wed Feb 09 2022 17:13:27 GMT+0700"
+          }
+         ]
+ **getRewardInfoById**
+   - Endpoint `GET /reward/:id`
+   - Response
+       
+         {
+            "id": "10",
+            "name": "Iphone X",
+            "price": "1000",
+            "cover_img": "",
+            "in_stock": "5"
+         }
+  ---
+
+
 # Commit Message Format
 
 ## Commit Type ที่ต้องการให้ทีมเรานำมาใช้งานจริง 
