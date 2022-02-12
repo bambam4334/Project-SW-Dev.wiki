@@ -55,7 +55,7 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
 ### User Profile Page
 
 ##### getUserInfo
-   - Endpoint `GET /userinfo`
+   - Endpoint `GET /userinfo/:id`
    - Header `Authorization : Bearer Token`
    - Response
        
@@ -69,7 +69,7 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
 ### Reward Page
 
 **getUserPoint**
-   - Endpoint `GET /userpoint`
+   - Endpoint `GET /userpoint/:id`
    - Header `Authorization : Bearer Token`
    - Response
        
@@ -91,7 +91,7 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
          ]
          
   **addUserPoint**
-   - Endpoint `POST /point`
+   - Endpoint `POST /addpoint`
    - Header `Authorization : Bearer Token`
    - Request 
          
@@ -104,7 +104,7 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
          200 OK
    
    **removeUserPoint**
-   - Endpoint `POST /point`
+   - Endpoint `POST /removepoint`
    - Header `Authorization : Bearer Token`
    - Request 
          
@@ -122,6 +122,8 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
     
          body
          {
+           "redeem_id": "",
+           "user_id": "62070093",
            "reward_id": "10",
            "time": "Wed Feb 09 2022 17:13:27 GMT+0700"
          }
