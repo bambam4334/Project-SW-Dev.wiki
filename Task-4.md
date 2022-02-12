@@ -22,6 +22,14 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
 | 1 |Flow use star point for exchange success | ทำการแลกของรางวัลสำเร็จ | คลิกปุ่มแลกรางวัลที่สีเข้ม (Opacity 100%)| alert "ของรางวัลจะถูกส่งตามที่อยู่ที่ทำการลงทะเบียนไว้" | ทำการแลกของรางวัลสำเร็จ |  
 | 2 |Flow use star point for exchange failed | ไม่สามารถแลกของรางวัลได้เนื่องจากกดเลือกสินค้าที่ใช้ดาวมากกว่าดาวที่มี | คลิกปุ่มแลกราววัลที่สีจาง (Opacity 50%) | alert "ไม่สามารถทำการแลกรางวัลได้เนื่องจากจำนวนดาวไม่เพียงพอ" | ทำการแลกของรางวัลไม่สำเร็จ |
 
+# Frontend
+
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/frontend/all.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/frontend/all.png" width="2006" height="1132"/>
+
+1. Design - Axure RP 10
+2. Use - Vue.js, Node.js
+3. Test - Acceptance Test
+4. Deploy - Heroku
 
 # Backend
 ## API List
