@@ -104,7 +104,7 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
          200 OK
    
    **removeUserPoint**
-   - Endpoint `DELETE /point`
+   - Endpoint `POST /point`
    - Header `Authorization : Bearer Token`
    - Request 
          
