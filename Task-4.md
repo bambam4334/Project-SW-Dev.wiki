@@ -1,3 +1,8 @@
+# Design Flow , Technial Design and Task
+ครั้งที่แล้วอาจารย์ยังไม่ได้ตรวจให้ค่ะ<br>
+[Task 2 Edit ](https://github.com/bambam4334/Project-SW-Dev/wiki/Task-2)<br>
+[Jira](https://62070095.atlassian.net/jira/software/projects/PMT/boards/1)
+
 # User Flow 
 ### Use Star Point For Exchange
 
