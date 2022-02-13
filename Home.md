@@ -17,6 +17,6 @@ __[Jira Software](https://62070095.atlassian.net/jira/software/projects/PMT/boar
 ## Table of Contents
 *   __[Task 1](https://github.com/bambam4334/Project-SW-Dev/wiki/Task-1)__
 *   __[Task 2](https://github.com/bambam4334/Project-SW-Dev/wiki/Task-2)__
-
-
+*   __[Task 3](https://github.com/bambam4334/Project-SW-Dev/wiki/Task-3)__
+*   __[Task 4](https://github.com/bambam4334/Project-SW-Dev/wiki/Task-4)__
 
