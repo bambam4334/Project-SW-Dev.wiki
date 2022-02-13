@@ -193,20 +193,6 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
 
 # Commit Message Format
 
-## Commit Type ที่ต้องการให้ทีมเรานำมาใช้งานจริง 
-| Commit Type  | Pattern  | Description  | Example |
-| ------------- | ------------- |  ------------- | ------------- |
-| feat | add (feature) (description) (commit no.)  | เมื่อบุคคลภายในทีมมีการเพิ่ม Feature ใหม่ (เพิ่มระบบแสดงความคิดเห็นต่อหนังสือที่อ่าน) | add search bar to search specific books (#00001) |
-| fix |  fix (description) (commit no.)  | เมื่อบุคคลภายในทีมมีการแก้ไข Bug ที่เกิดขึ้น (แก้ไขการแสดงหนังสือที่ไม่เกี่ยวข้อง ขณะใช้ระบบค้นหาหนังสือ) |  fix a bug causes a book to appear more than one (#00002) |
-| docs | (action) (file) (change) (commit no.)  |  เมื่อบุคคลภายในทีมมีการแก้ไขข้อมูลภายใน Changelog (แก้ไข Record ภายใน Changelog) | update changelog instruction (#00003) |
-| style | (action) (description) (commit no.) | เมื่อบุคคลภายในทีมมีการแก่ไขความสวยงาม หรือรูปแบบของ Code ที่จะไม่ทำให้เกิดการกระทบต่อระบบ (เพิ่ม Semi-Colons(;), Whitespaces( ) หรืออื่นๆ) | fix formatting (#00004) |
-| refactor | (action) (description) (commit no.)  |  เมื่อบุคคลภายในทีมมีการแก้ไข Code ที่ไม่ได้เกี่ยวข้องกับการเพิ่ม Feature หรือการแก้ Bug (แก้ไขตัวแปรภายใน Code) | remove redundant styles (#00005) |
-| perf | (action) (description) (commit no.)  | เมื่อบุคคลภายในทีมมีการปรับปรุง Code ให้มีประสิทธิภาพมากขึ้น (แก้ไขการค้นหาหนังสือ ให้ใช้เวลาน้อยลง และค้นหาได้เร็วขึ้น) |  change payment working flow (#00006) |
-| test | (action) (description) (commit no.)  |  เมื่อบุคคลภายในทีมมีการเพิ่ม Testcase ภายในระบบ (เพิ่มการตรวจสอบ Credit Card ที่ถูกต้อง) | fix tests (#00007) |
-| build | (type) (action) (package) (commit no.)  | เมื่อบุคคลภายในทีมมีการ Build (ใช้คำสั่ง npm หรือมีการเพิ่ม External Dependencies) | npm update fsevents to 1.0.14 (#00008) |
-| chore | (action) (description) (commit no.)  | เมื่อบุคคลภายในทีมมีการแก้ไขไฟล์ที่ไม่เกี่ยวของกับ Source Files หรือ Test Files (แก้ไข .Gitignore)|edit gitignore (#00009) |
-| revert | revert to from (commit no.) to (commit no.)  | เมื่อบุคคลภายในทีมมีการย้อน Commit กลับไปเป็น Version ก่อนหน้า | revert to from (#00010) to (#00009)  |
-
 # Deployment on Target Server 
    ใช้ Heroku ในการ Deploy
 
