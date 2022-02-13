@@ -3,6 +3,9 @@
 [Task 2 Edit ](https://github.com/bambam4334/Project-SW-Dev/wiki/Task-2)<br>
 [Jira](https://62070095.atlassian.net/jira/software/projects/PMT/boards/1)
 
+# Deployment
+https://plttestapp.herokuapp.com
+
 # User Flow 
 ### Use Star Point For Exchange
 
@@ -20,6 +23,10 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
 # UI Flow
 
 <img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/Kill%20feature%20pic/UI%20Flow%20lastest/Screen%20Shot%202565-02-09%20at%2022.07.22.png?raw=true" width="780" height="300"/>
+
+    ผู้ใช้เริ่มต้นที่หน้าหลักจากนั้นทำการกดที่สัญลักษณ์คน🧑🏻‍💼 บริเวณ navigation bar เพื่อเข้สู่หน้า user profile
+    จากนั้นผู้ใช้กดที่ปุ่ม"แลกของรางวัล" เพื่อเข้าสู่หน้าแลกรางวัล ผู้ใช้ทำการกดที่ปุ่ม"แลกรางวัล"เพื่อแลกรางวัล
+    รายการนั้น แสดงหน้า pop-up สรุปรายละเอียดของรางวัลที่จะแลก
 
 # Acceptance Test
 | Case No.  | Case Name | Case description  | click("แลกรางวัล") | Expected result | Test result | 
