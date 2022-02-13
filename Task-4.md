@@ -29,7 +29,7 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
 
 # Frontend
 
-<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/frontend/all.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/frontend/all.png" width="2006" height="1132"/>
+<img src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/frontend/all.png" data-canonical-src="https://github.com/bambam4334/Project-SW-Dev/blob/main/Pic/frontend/all.png" width="800" height="500"/>
 
 1. Design - Axure RP 10
 2. Use - Vue.js, Node.js
