@@ -179,6 +179,16 @@ pop-up ยืนยันการแลกรางวัลหากคะแ�
          }
   ---
 
+# Database
+
+| Table Name | name | type  | Required | Unique |
+| ------------- | ------------- |  ------------- |  :-------------: |  :-------------: |
+| Reward_History |`redeem_id`<br/>`user_id`<br/>`reward_id`<br/>`time_exchange`| `ObjectId` <br/>`ObjectId`<br/>`ObjectId`<br/>`ObjectId`<br/>| ✔︎<br/>✔︎<br/>✔︎<br/><br/> |✔︎<br/><br/><br/><br/>|   
+| Reward | `reward_id`<br/>`reward_name`<br/>`reward_price`<br/>`reward_img`<br/>`reward_stock`|`ObjectId` <br/>`String`<br/>`String`<br/>`String`<br/>`String`| ✔︎<br/><br/><br/><br/><br/>| ✔︎<br/><br/><br/><br/><br/> |
+| User | `user_id`<br/>`user_password`<br/>`name`<br/>`lastname`<br/>`user_address`<br/>`email`<br/>`user_point` |`ObjectId` <br/>`String`<br/>`String`<br/>`String`<br/>`String`<br/>`String`<br/>`String` |✔︎<br/><br/><br/><br/><br/><br/><br/>| ✔︎<br/><br/><br/><br/><br/><br/><br/>| 
+| Owned_Book |`book_id`<br/>`user_id`|`ObjectId` <br/>`ObjectId` |✔︎<br/>✔︎|✔︎<br/>✔︎| 
+| Book |`book_id`<br/>`book_name`<br/>`book_price`<br/>`book_publisher`<br/>`book_author`<br/>`book_cover`<br/>`synopsis`<br/>`story` |`ObjectId` <br/>`String`<br/>`String`<br/>`String`<br/>`String`<br/>`String`<br/>`String`<br/>`Object`|✔︎<br/><br/><br/><br/><br/><br/><br/><br/> | ✔︎<br/><br/><br/><br/><br/><br/><br/><br/> |  
+
 
 # Commit Message Format
 
