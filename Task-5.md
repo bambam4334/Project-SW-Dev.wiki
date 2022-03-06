@@ -1,13 +1,13 @@
 # Task 5
-[Project Structure]()
+### Project Structure
 
-[Responsibility]()
+### Responsibility
 
-[Testing Strategies](https://github.com/bambam4334/Project-SW-Dev/wiki/Testing-Strategies-and-Tools)
+### Testing Strategies
 
-[Testing Our Project]()
+### Testing Our Project
 
-[Testing Result]()
+### Testing Result
 
-[Line Change and Commit]()
+### Line Change and Commit
 
