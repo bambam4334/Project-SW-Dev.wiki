@@ -1,5 +1,9 @@
 # Task 5
 ## Project Structure
+
+## Responsibility
+
+## Testing Strategies
 **Tools ที่ใช้ในการตรวจสอบ**
 
 - Frontend : Jest
@@ -69,9 +73,6 @@
    * ทดสอบว่าทุก function ที่ถูกเรียกมีการทำงานถูกต้องหรือไม่
 
 
-## Responsibility
-
-## Testing Strategies
 
 ## Testing Our Project
 
