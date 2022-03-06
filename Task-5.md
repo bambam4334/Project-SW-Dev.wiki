@@ -3,7 +3,7 @@
 
 [Responsibility]()
 
-[Testing Strategies]()
+[Testing Strategies](https://github.com/bambam4334/Project-SW-Dev/wiki/Testing-Strategies-and-Tools)
 
 [Testing Our Project]()
 
