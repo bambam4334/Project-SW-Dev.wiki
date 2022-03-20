@@ -1,15 +1,13 @@
 # Design Pipeline Frontend
-## pipeline
-### Frontend
- - Pull Code
+ ###   Pull Code
 ```
 git branch: 'development', url: 'https://github.com/pateerapat/read-like-a-book.git'
 ```
-- Setup Environment
+###   Setup Environment
 ```
 withEnv(["cookieKey"="RLABWEBAPPLICATION"])
 ```
- - Download Dependencies
+ ###   Download Dependencies
 ```
 "dependencies": {
     "axios": "^0.26.1",
@@ -22,38 +20,38 @@ withEnv(["cookieKey"="RLABWEBAPPLICATION"])
     "nodemon": "^2.0.15"
   }
 ```
- - Unit Test
+ ###  Unit Test
 ```
  sh 'npx cypress run --spec "cypress/integration/unit-testing.js"'
 ```
- - Component Test
+ ###  Component Test
 ```
 sh 'npx cypress run --spec "cypress/integration/component-testing.js"'
 ```
- - Integration Test
+ ###  Integration Test
 ```
 sh 'npx cypress run --spec "cypress/integration/integration-testing.js"'
 ```
- - E2E testing
+ ###  E2E testing
 ```
 sh 'npx cypress run --spec "cypress/integration/e2e-testing.js"'
 ```
- - Deploy
+ ###  Deploy
 ```
 Deploy with Docker🐋 on Heroku
 ```
 ----------
-### Backend
-- Pull Code
+# Design Pipeline  Backend
+###  Pull Code
 ```
 git branch: 'development', url: 'https://github.com/pateerapat/book-test-api.git'
 ```
-- Setup Environment
+###  Setup Environment
 ```
 withEnv(['SECRET=RLAB',
 'MONGODB_URI=mongodb+srv://it-kmitl-book-service:rlYoI93uugf5H4sJ@book-service-east.zgdyk.mongodb.net/plt-book-service?retryWrites=true&w=majority'])
 ```
- - Download Dependencies
+ ###  Download Dependencies
 ```
  sh 'npm install'
 ```
@@ -72,19 +70,19 @@ withEnv(['SECRET=RLAB',
   "nodemon": "^2.0.15",          
   "typescript": "^4.6.2"
 ```
- - Unit Test
+ ###  Unit Test
 ```
  sh 'npx cypress run --spec "cypress/integration/unit-testing.js"'
 ```
- - Integration Test
+ ### Integration Test
 ```
 sh 'npx cypress run --spec "cypress/integration/integration-testing.js"'
 ```
- - E2E testing
+ ###  E2E testing
 ```
 sh 'npx cypress run --spec "cypress/integration/e2e-testing.js"'
 ```
- - Deploy
+ ###  Deploy
 ```
 Deploy with Docker🐋 on Heroku
 ```
