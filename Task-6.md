@@ -3,40 +3,46 @@
 ### Frontend
  - Pull Code
 ```
+git branch: 'development', url: 'https://github.com/pateerapat/read-like-a-book.git'
 ```
 - Setup Environment
 ```
+withEnv(["cookieKey"="RLABWEBAPPLICATION"])
 ```
  - Download Dependencies
 ```
-"dependencies": {    
-  "@cypress/code-coverage": "^3.9.12",     
-  "bcryptjs": "^2.4.3",     
-  "cors": "^2.8.5",     
-  "cypress": "^9.5.2",     
-  "dotenv": "^16.0.0",     
-  "express": "^4.17.3",     
-  "express-validator": "^6.14.0",     
-  "jsonwebtoken": "^8.5.1",     
-  "jwt-check-expiration": "^1.0.5",     
-  "mongoose": "^6.2.4",     
-  "nodemon": "^2.0.15",          
-  "typescript": "^4.6.2"   
-}
+"dependencies": {
+    "axios": "^0.26.1",
+    "cookie-session": "^2.0.0",
+    "cypress": "^9.5.2",
+    "dotenv": "^16.0.0",
+    "ejs": "^3.1.6",
+    "express": "^4.17.3",
+    "node-fetch": "^2.6.7",
+    "nodemon": "^2.0.15"
+  }
 ```
  - Unit Test
 ```
+ sh 'npx cypress run --spec "cypress/integration/unit-testing.js"'
 ```
  - Component Test
 ```
+sh 'npx cypress run --spec "cypress/integration/Component-testing.js"'
 ```
  - Integration Test
 ```
+sh 'npx cypress run --spec "cypress/integration/integration-testing.js"'
+```
+ - E2E testing
+```
+sh 'npx cypress run --spec "cypress/integration/e2e-testing.js"'
 ```
  - Deploy
 ```
 Deploy with Docker🐋 on Heroku
 ```
+----------
 ### Backend
 - Pull Code
 ```
@@ -76,7 +82,7 @@ sh 'npx cypress run --spec "cypress/integration/integration-testing.js"'
 ```
  - E2E testing
 ```
-sh 'npx cypress run --spec "cypress/integration/unit-testing.js"'
+sh 'npx cypress run --spec "cypress/integration/e2e-testing.js"'
 ```
  - Deploy
 ```
