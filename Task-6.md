@@ -28,7 +28,7 @@ withEnv(["cookieKey"="RLABWEBAPPLICATION"])
 ```
  - Component Test
 ```
-sh 'npx cypress run --spec "cypress/integration/Component-testing.js"'
+sh 'npx cypress run --spec "cypress/integration/component-testing.js"'
 ```
  - Integration Test
 ```
