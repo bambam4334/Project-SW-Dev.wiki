@@ -1,6 +1,6 @@
 # Design Pipeline Frontend
 ## pipeline
-#### Frontend
+### Frontend
  - Pull Code
 ```
 ```
@@ -35,26 +35,22 @@
 ```
  - Deploy
 ```
+Deploy with Docker🐋 on Heroku
 ```
-#### Backend
+### Backend
 - Pull Code
 ```
-        stage('Pull code') {
-            steps {
-                git branch: 'development', url: 'https://github.com/pateerapat/book-test-api.git'
-            }
+git branch: 'development', url: 'https://github.com/pateerapat/book-test-api.git'
 ```
 - Setup Environment
 ```
-stage('Setup environment') {
-            steps {
-                withEnv(['SECRET=RLAB', 'MONGODB_URI=mongodb+srv://it-kmitl-book-service:rlYoI93uugf5H4sJ@book-service-east.zgdyk.mongodb.net/plt-book-service?retryWrites=true&w=majority']) {
-                    // some block
-                }
-            }
-        }
+withEnv(['SECRET=RLAB',
+'MONGODB_URI=mongodb+srv://it-kmitl-book-service:rlYoI93uugf5H4sJ@book-service-east.zgdyk.mongodb.net/plt-book-service?retryWrites=true&w=majority'])
 ```
  - Download Dependencies
+```
+ sh 'npm install'
+```
 ```
 "dependencies": {    
   "@cypress/code-coverage": "^3.9.12",     
@@ -72,10 +68,17 @@ stage('Setup environment') {
 ```
  - Unit Test
 ```
+ sh 'npx cypress run --spec "cypress/integration/unit-testing.js"'
 ```
  - Integration Test
 ```
+sh 'npx cypress run --spec "cypress/integration/integration-testing.js"'
+```
+ - E2E testing
+```
+sh 'npx cypress run --spec "cypress/integration/unit-testing.js"'
 ```
  - Deploy
 ```
+Deploy with Docker🐋 on Heroku
 ```
