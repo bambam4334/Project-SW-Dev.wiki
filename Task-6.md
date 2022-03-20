@@ -86,3 +86,12 @@ sh 'npx cypress run --spec "cypress/integration/e2e-testing.js"'
 ```
 Deploy with Docker🐋 on Heroku
 ```
+# Line Change and Commit
+| Case No.  | Name | Line Change (%)  | No. of Commit (% |
+| :-------------: | :-------------: |  :-------------: | :------------: | 
+| 1 |bambam4334| 537    (21%) |81     (28%)|
+| 2 |Phuwadech153| 410    (16%) |27     (9%)| 
+| 3 |aynipus|397    (15%)|63     (22%)|
+| 4 |pateerapat |345    (13%)|21     (7%)|
+| 5 |Supisaraporn |557    (21%)|43     (15%)|
+| 6 |TheonlyEuro |362    (14%)|54     (19%)|
