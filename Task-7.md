@@ -23,7 +23,7 @@
     "jest": "^27.5.1"
 }
 ```
- ###  Deploy development brabch
+ ###  Deploy development branch
 ```
  echo 'automatic deploy development branch to heroku'
 ```
@@ -47,6 +47,16 @@
 ```
  echo 'automatic deploy main branch to heroku'
 ```
+
+# Build
+| Date  | Build | Build Success  | Build Failure |
+| :-------------: | :-------------: |  :-------------: | :------------: | 
+|2022/03/20|9|1|8|
+|2022/03/21|6|6|0|
+|2022/03/26|1|0|1|
+|2022/03/27|1|0|1|
+|2022/03/31|4|1|3|
+
 ----------
 # Design Pipeline  Backend
 ###  Pull Code
@@ -105,11 +115,11 @@
 # Build
 | Date  | Build | Build Success  | Build Failure |
 | :-------------: | :-------------: |  :-------------: | :------------: | 
-|2022/03/20|9|1|8|
-|2022/03/21|6|6|0|
+|2022/03/20|6|0|6|
+|2022/03/21|1|0|1|
 |2022/03/26|1|0|1|
-|2022/03/27|1|0|1|
-|2022/03/31|4|1|3|
+|2022/03/27|13|1|12|
+|2022/03/31|2|1|1|
 
 # Docker Hub
 
