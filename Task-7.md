@@ -330,9 +330,9 @@ CMD ["executable", "param1", "param2"…].
 # Line Change and Commit
 | Case No.  | Name | Line Change (%)  | No. of Commit (% |
 | :-------------: | :-------------: |  :-------------: | :------------: | 
-| 1 |bambam4334| 537    (21%) |81     (28%)|
-| 2 |Phuwadech153| 410    (16%) |27     (9%)| 
-| 3 |aynipus|397    (15%)|63     (22%)|
-| 4 |pateerapat |345    (13%)|21     (7%)|
-| 5 |Supisaraporn |557    (21%)|43     (15%)|
-| 6 |TheonlyEuro |362    (14%)|54     (19%)|
+| 1 |bambam4334| 538    (18%) |82     (28%)|
+| 2 |Phuwadech153| 410    (13%) |27     (9%)| 
+| 3 |aynipus|397    (13%)|63     (21%)|
+| 4 |pateerapat |651    (21%)|25     (8%)|
+| 5 |Supisaraporn |557    (18%)|43     (14%)|
+| 6 |TheonlyEuro |491    (16%)|57     (19%)|
