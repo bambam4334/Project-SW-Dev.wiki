@@ -328,7 +328,7 @@ CMD ["executable", "param1", "param2"…].
 ```
 
 # Line Change and Commit
-| Case No.  | Name | Line Change (%)  | No. of Commit (% |
+| Case No.  | Name | Line Change (%)  | No. of Commit (%) |
 | :-------------: | :-------------: |  :-------------: | :------------: | 
 | 1 |bambam4334| 538    (18%) |82     (28%)|
 | 2 |Phuwadech153| 410    (13%) |27     (9%)| 
