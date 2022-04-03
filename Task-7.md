@@ -101,15 +101,15 @@
 ```
  echo 'automatic deploy main branch to heroku'
 ```
-# Line Change and Commit
-| Case No.  | Name | Line Change (%)  | No. of Commit (% |
+
+# Build
+| Date  | Build | Build Success  | Build Failure |
 | :-------------: | :-------------: |  :-------------: | :------------: | 
-| 1 |bambam4334| 537    (21%) |81     (28%)|
-| 2 |Phuwadech153| 410    (16%) |27     (9%)| 
-| 3 |aynipus|397    (15%)|63     (22%)|
-| 4 |pateerapat |345    (13%)|21     (7%)|
-| 5 |Supisaraporn |557    (21%)|43     (15%)|
-| 6 |TheonlyEuro |362    (14%)|54     (19%)|
+|2022/03/20|9|1|8|
+|2022/03/21|6|6|0|
+|2022/03/26|1|0|1|
+|2022/03/27|1|0|1|
+|2022/03/31|4|1|3|
 
 # Docker Hub
 
@@ -316,3 +316,13 @@ The CMD instruction should be used to run the software contained in your image,
 along with any arguments. CMD should almost always be used in the form of 
 CMD ["executable", "param1", "param2"…].
 ```
+
+# Line Change and Commit
+| Case No.  | Name | Line Change (%)  | No. of Commit (% |
+| :-------------: | :-------------: |  :-------------: | :------------: | 
+| 1 |bambam4334| 537    (21%) |81     (28%)|
+| 2 |Phuwadech153| 410    (16%) |27     (9%)| 
+| 3 |aynipus|397    (15%)|63     (22%)|
+| 4 |pateerapat |345    (13%)|21     (7%)|
+| 5 |Supisaraporn |557    (21%)|43     (15%)|
+| 6 |TheonlyEuro |362    (14%)|54     (19%)|
