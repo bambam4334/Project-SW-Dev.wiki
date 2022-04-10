@@ -36,3 +36,7 @@ Semantic versioning คือ รูปแบบเวอร์ชันขอ�
 | 4 |pateerapat |651    (21%)|25     (8%)|
 | 5 |Supisaraporn |557    (18%)|43     (14%)|
 | 6 |TheonlyEuro |491    (16%)|57     (19%)|
+
+## Deploy ไปยังเครื่อง server 
+- Frontend - http://159.65.12.177:2515/
+- Backend - http://159.223.45.216:2515/
