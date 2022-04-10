@@ -1,7 +1,7 @@
-# Versioning Strategy
+## Versioning Strategy
 โปรเจกต์นี้จะใช้ semantic versioning โดยจะใช้ Jenkins ในการทำ
 
-# Meaning of Semantic versioning
+## Meaning of Semantic versioning
 Semantic versioning คือ รูปแบบเวอร์ชันของ software จะมีตัวเลข 3 หลัก เช่น 1.1.1, 1.0.0 เป็นต้น โดยในแต่ละหลักจะมีความหมายที่แตกต่างกัน ดังนี้
 
 - **Major** นั้นจะเป็น ตัวเลขเวอร์ชันที่บอกการเปลี่ยนแปลงใหญ่ๆ เช่น การเปลี่ยนแปลง API เป็นต้น เมื่อเลขของ Major เปลี่ยนนั้นเลขของ Minor และ Patch จะถูกกลับเป็น 0 โดย Public version จะเริ่มที่ 1.0.0 และ Pre-release หรือเวอร์ชันก่อนปล่อยให้คนอื่นสามารถใช้งาน จะเริ่มที่ 0.1.0
@@ -10,9 +10,9 @@ Semantic versioning คือ รูปแบบเวอร์ชันขอ�
 
 - **Patch** จะเป็นตัวเลขในหลักที่ 3 หรือ หลักสุดท้าย เลขนี้จะถูกเปลี่ยนเมื่อมีการแก้บัค อย่างเช่น 1.0.0 มีฟังก์ชันบางอย่างติดบัคอยู่โดยเราจะอัพเดตแก้บัคเลข Patch จะถูกเปลี่ยนเป็น 1.0.1 เป็นต้น
 
-# Why using Semantic version
+## Why using Semantic version
 มีความเข้าใจง่ายเมื่อมีการเปลี่ยนแปลงต่างๆได้ชัดเจนและรู้ถึงระดับของการแก้ไขของ software
 
-# Strenght point of semantic versioning
+## Strenght point of semantic versioning
 - ทราบถึงรายละเอียดการเปลี่ยนแปลงของเวอร์ชันต่างๆ
 - รู้ถึงข้อดีข้อเสียของสิ่งที่กำลังพัฒนา
