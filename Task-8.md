@@ -31,11 +31,7 @@ Major.Minor.Patch
 
 | Date  | Build | Build Success  | Build Failure |
 | :-------------: | :-------------: |  :-------------: | :------------: | 
-|2022/03/20|6|0|6|
-|2022/03/21|1|0|1|
-|2022/03/26|1|0|1|
-|2022/03/27|13|1|12|
-|2022/03/31|2|1|1|
+|2022/04/10|0|0|0|
 
 ## Line Change and Commit 
 | Case No.  | Name | Line Change (%)  | No. of Commit (%) |
