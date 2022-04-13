@@ -1,5 +1,3 @@
-# Task 9
-
 ## OWASP Docker Top 10
 
 
@@ -58,3 +56,53 @@
 	คือ container ส่วนใหญ่ไม่ต้องการเขียนข้อมูลหรือ mount ไปยัง file system ดังนั้นกำหนดให้ container ทำงานแบบ read-only ก็พอ ช่วยทำให้มีความปลอดภัยมากขึ้น
 * ### D10 Logging 
 	คือ ทุก ๆ container, host และเครื่องมือในการ deploy ไม่ว่าจะเกิดเหตุการณ์ใด ๆ ก็ตามจะต้องถูกบันทึกไว้เสมอ เพื่อให้สามารถพิสูจน์การทำงานและตัวตนได้ โดย log ไม่ได้เขียนไว้ใน container แนะนำให้เก็บแบบ remote หรือพวก centralize log ไป
+## 12-factor with Docker
+คือ ตัวช่วยเพื่อให้เราทราบว่าจะทำ Application Software เพื่อให้บริการผ่านอินเทอร์เน็ต อย่างไร หรือ ทำงานร่วมกับ Cloud อย่างไร ให้มีประสิทธิภาพ
+
+
+ ###   สรุปเรื่องของ 12-factor
+ 1. CODEBASE  - การนำSource Code  ในระบบมาควบคุมการแก้ไขให้เป็นแบบรวมศูนย์ และ มีความสัมพันธ์แบบหนึ่งต่อหนึ่งระหว่าง CodebaseและAppเสมอ โดย Source Code ที่เราเก็บไว้ จะต้องเป็นโค้ดที่พร้อม Build และ Deploy สู่ Environment ต่างๆเสมอ ไม่ว่าจะ Development Server / Production Server
+ 
+<img src="https://12factor.net/images/codebase-deploys.png" width="400" height="300"/>
+
+2. DEPENDENCY - 	เมื่อเรามี Source Code ที่พร้อมจะใช้งานแล้ว แต่โค้ดไม่สามารถทำงานได้ด้วยตัวเอง ดังนั้นเราจะต้องกำหนดซอฟต์แวร์ Dependency รวมไปถึง Version ที่จะถูกใช้งานในแต่ละ Environement และทุกครั้งที่มีการแก้ไขเปลี่ยนแปลง Source Code หรือมีการ Build ใหม่เราจะต้องทำการเรียกใช้หรือติดตั้ง Dependency ใหม่เสมอ 
+
+<img src="https://miro.medium.com/max/1172/0*28khGHDxDtoJmTRz.png" width="700" height="350"/>
+
+3. CONFIG - Source Code ที่ผ่านการทดสอบอย่างสมบูรณ์และ Build พร้อมจะ Deploy เราจะต้องมีการจัดการเรื่องของ Config ไว้ให้เรียบร้อยโดยจัดการ Environment Variable ทุกตัว ของทุกระบบที่เรามีเพื่อไม่ให้สับสน เข้าใจได้ง่าย และปลอดภัย
+
+
+4. BACKING SERVICES - Service ต่างๆ ที่ถูกใช้ใน Application Software ของเรา โดยเรียกใช้ผ่าน Network เช่น
+- Database (อย่าง MySQL, MSSQL)
+- Messaging/Queueing Systems (อย่าง RabbitMQ)
+- SMTP services เพื่อใช้งาน email (อย่าง Postfix)
+- Caching Systems (อย่าง Redis, Memcached)
+<img src="https://12factor.net/images/attached-resources.png" width="600" height="350"/>
+
+5. BUILD / RELEASE / RUN - เมื่อ Source Code พร้อมที่จะ Deploy แล้ว เราก็จะทำ 3 ขั้นตอนคือ
+- Build stage — คือ แปลงจาก Source Code ไปเป็นซอฟต์แวร์ที่พร้อมจะทำงาน (executable)
+- Release stage — คือ นำซอฟต์แวร์ที่ได้จากขั้นตอน Build มารวมกับ Config เพื่อเตรียมนำไปใช้งาน
+- Run stage — นำซอฟต์แวร์ไปใช้งานใน Environment ต่างๆ
+
+ <img src="https://12factor.net/images/release.png" width="500" height="300"/>
+ 
+ 6. PROCESSES - จะช่วยทำให้Application Software รองรับการทำงานพร้อมกันในหลายๆ Server เพราะเมื่อ Cloud Server มีหลายตัว แต่ Session ถูกสร้างไว้แค่บนเครื่องใดเครื่องหนึ่ง จำทำให้เกิดปัญหาเมื่อผู้ใช้งานเปิดเว็บเราอีกครั้ง แปลว่าอาจถูกเรียก Cloud Server อีกตัวหนึ่ง แล้วผู้ใช้คนนั่นก็จะไม่พบ Session เดิม เช่น ระบบ Member Login เป็นต้น
+ 
+  <img src="https://miro.medium.com/max/1400/0*7Uaozui6GiCONBPD.png" width="450" height="300"/>
+  
+7. PORT BINDING - ให้ระบุว่า Service เราแต่ละตัวใช้ Port อะไร เวลาเรียกใช้ ก็จะรู้ว่า ถ้าอยู่วง Network เดียวกัน แต่ต่อด้วย Port นี้ จะต้องได้ Service นี้เสมอ
+
+8. CONCURRENCY - เป็นแนวคิดแบบเดียวกับ Microservices ที่แยกการทำงานออกเป็นส่วนๆ เมื่อตัวไหนใช้ทรัพยากรมาก ก็ทำการ Scale out เพิ่มออกไปให้รองรับได้กว้างขึ้น
+<img src="https://12factor.net/images/process-types.png" width="500" height="350"/>
+
+9. DISPOSABILITY - Application ของเราจะต้องมีการเริ่มต้นทำงานได้ไว (fast startup) และจบการทำงานได้อย่างสมบูรณ์แบบ (graceful shutdown) โดย Process ต่างๆ จะต้องถูกจัดการได้อย่างดี ตั้งแต่เริ่มต้นจนจบ
+
+10. DEV/PROD PARITY - ต้องทำ Environment ให้มีความแตกต่างกันน้อยที่สุด เช่น Development/SIT/UAT กับ Production ใช้ซอร์ฟแวร์และเวอร์ชั่นเดียวกันทุกตัว มี Config ใกล้เคียงกัน เป็นต้น รวมถึงการทำ Deployment จาก Environment หนึ่งไปยังอีก Environment หนึ่ง จะต้องทำได้รวดเร็ว
+
+<img src="https://miro.medium.com/max/1400/0*Q6BsAWQYGeg4PNLj.png" width="500" height="350"/>
+
+11. LOGS - ให้ทำ Logs การกระทำต่างๆ มันออกมาในรูปแบบของ stdout (Standard Output) จากนั้นค่อยเอาซอร์ฟแวร์เก็บ Logs มา capture และจัดการข้อมูลเหล่านี้อีกที ข้อดีคือ พอ Application เราส่ง stdout ปุ๊บ เราจะสามารถเห็น logs การกระทำต่างๆ ได้เลย และถ้าต้องการดูย้อนหลัง ค่อยไปดูจากระบบ Logs อีกครั้ง 
+<img src="https://miro.medium.com/max/1400/0*brrrBGDZ9FT0Rko7.png" width="650" height="300"/>
+
+12. ADMIN PROCESSES - การแยกชุดคำสั่งที่ใช้ทำงานระดับ Server Admin  ออกจาก Application ของเรา
+
