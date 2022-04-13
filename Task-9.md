@@ -293,3 +293,214 @@ There is a couple of prerequisite to build this application
          "id": "5638b363c5cd0825511690bd"
        }
       ]
+#### 1.Codebase
+- Create a repo on Github
+- Put the code under git
+		
+        $ echo "# messageApp" >> README.md
+		$ git init
+		$ git add .
+		$ git commit -m 'First commit'
+		$ git remote add origin git@github.com:GITUSER/messageApp.git
+		$ git push origin master
+        
+#### 2. Dependencies
+
+Declaration are done in package.json file.
+
+Let's add sails-mongo (mongodb driver) as we'll need it very quicky
+
+		npm install sails-mongo --save
+
+The package.json file should look like the following:
+
+    {
+      "name": "messageApp",
+      "private": true,
+      "version": "0.0.0",
+      "description": "a Sails application",
+      "keywords": [],
+      "dependencies": {
+        "ejs": "2.3.4",
+        "grunt": "0.4.5",
+        "grunt-contrib-clean": "0.6.0",
+        "grunt-contrib-coffee": "0.13.0",
+        "grunt-contrib-concat": "0.5.1",
+        "grunt-contrib-copy": "0.5.0",
+        "grunt-contrib-cssmin": "0.9.0",
+        "grunt-contrib-jst": "0.6.0",
+        "grunt-contrib-less": "1.1.0",
+        "grunt-contrib-uglify": "0.7.0",
+        "grunt-contrib-watch": "0.5.3",
+        "grunt-sails-linker": "~0.10.1",
+        "grunt-sync": "0.2.4",
+        "include-all": "~0.1.6",
+        "rc": "1.0.1",
+        "sails": "~0.12.3",
+        "sails-disk": "~0.10.9",
+        "sails-mongo": "^0.12.0"  // Newly added dependency
+      },
+      "scripts": {
+        "debug": "node debug app.js",
+        "start": "node app.js"
+      },
+      "main": "app.js",
+      "repository": {
+        "type": "git",
+        "url": "git://github.com/GITUSER/messageApp.git"
+      },
+      "author": "AUTHOR",
+      "license": ""
+		}
+        
+Dependencies are isolated within node-modules folder where all the npm libraries are compiled and installed.
+
+    $ ls node_modules/
+    ejs                  grunt-contrib-coffee grunt-contrib-cssmin grunt-contrib-uglify grunt-sync           sails
+    grunt                grunt-contrib-concat grunt-contrib-jst    grunt-contrib-watch  include-all          sails-disk
+    grunt-contrib-clean  grunt-contrib-copy   grunt-contrib-less   grunt-sails-linker   rc                   sails-mongo
+    
+   #### 3. Configuration
+   In config/connections.js, we define the mongo connection and use MONGO_URL environment variable to pass the mongo connection string.
+
+    module.exports.connections = {
+      mongo: {
+        adapter: 'sails-mongo',
+        url: process.env.MONGO_URL
+      }
+	};
+In config/model.js, we make sure the mongo connection defined above is the one used.
+
+    module.exports.models = {
+      connection: 'mongo',
+      migrate: 'safe'
+    };
+Those changes enable to provide a different MONGO_URL very easily as it's defined in the environment.
+
+#### 4. External services
+Handle external services as external resources of the application.
+
+Examples:
+
+- database 
+- log services
+- ...
+
+This ensure the application is loosely coupled with the services so it can easily switch provider or instance if needed
+
+#### 5 - Build / Release / Run
+We'll use Docker in the whole development pipeline. We will start by adding a Dockerfile that will help define the build phase (during which the dependencies are compiled in node-modules folder)
+
+    FROM node:4.4.5
+    ENV LAST_UPDATED 20160617T185400
+
+    # Copy source code
+    COPY . /app
+
+    # Change working directory
+    WORKDIR /app
+
+    # Install dependencies
+    RUN npm install
+
+    # Expose API port to the outside
+    ENV PORT 80
+    EXPOSE 80
+
+    # Launch application
+    CMD ["npm","start"]
+Let's build our application $ docker build -t message-app:v0.1 .
+
+And verify the resulting image is in the list of available images
+
+      $ docker images
+      REPOSITORY        TAG           IMAGE ID           CREATED             SIZE
+      message-app       v0.1          f35464cf4b0b       2 seconds ago       769 MB
+Now the image (build) is available, execution environment must be injected to create a release.
+
+There are several options to inject the configuration in the build, among them
+
+- create a new image based on the build 
+- define a Compose file
+We'll go for the second option and define a docker-compose file where the MONGO_URL will be set with the value of the execution environment
+
+
+    version: '3'
+    services:
+      mongo:
+        image: mongo:3.2
+        volumes:
+          - mongo-data:/data/db
+        expose:
+          - "27017"
+      app:
+        image: message-app:v0.1
+        ports:
+          - "8000:80"
+        links:
+          - mongo
+        depends_on:
+          - mongo
+        environment:
+          - MONGO_URL=mongodb://mongo/messageApp
+    volumes:
+      mongo-data:
+      
+This file defines a release as it considers a given build and inject the execution environment.
+
+The run phase can be done manually with Compose CLI or through an orchestrator (Docker Cloud).
+
+Compose CLI enables to run the global application as simple as docker-compose up -d
+
+#### 6 - Processes
+An application is made up of several processes.
+
+Each process must be stateless and must not have local storage (sessions, ...).
+
+This is required
+
+- for scalability
+- fault tolerance (crashes, ...)
+
+### What does that mean for our application ?
+  
+In config/sessions.js, we need to modify the adapter to store session in a distributed Redis kv store (MongoDB is another possible option).
+
+    module.exports.session = {
+      ...
+      adapter: 'redis',
+      host: process.env.REDIS_HOST || 'localhost',
+      ...
+    };
+Once done, the app needs to be rebuilt docker build -t message-app:v0.2 .
+
+REDIS_HOST needs to be added to the docker-compose file as the new release will run against this kv store.
+
+    version: '3'
+    services:
+      mongo:
+        image: mongo:3.2
+        volumes:
+          - mongo-data:/data/db
+        expose:
+          - "27017"
+      kv:
+        image: redis:alpine
+        volumes:
+          - redis-data:/data
+        expose:
+          - "6379"
+      app:
+        image: message-app:v0.2 # New version taking into account REDIS_URL
+        ports:
+          - "8000:80"
+        links:
+          - mongo
+        depends_on:
+          - mongo
+        environment:
+          - MONGO_URL=mongodb://mongo/messageApp
+          - REDIS_URL=redis
+    volumes:
+      mongo-data:
+      redis-data:
