@@ -293,7 +293,7 @@ There is a couple of prerequisite to build this application
          "id": "5638b363c5cd0825511690bd"
        }
       ]
-#### 1.Codebase
+#### 1 . Codebase
 - Create a repo on Github
 - Put the code under git
 		
@@ -304,7 +304,7 @@ There is a couple of prerequisite to build this application
 		$ git remote add origin git@github.com:GITUSER/messageApp.git
 		$ git push origin master
         
-#### 2. Dependencies
+#### 2 . Dependencies
 
 Declaration are done in package.json file.
 
@@ -360,7 +360,7 @@ Dependencies are isolated within node-modules folder where all the npm libraries
     grunt                grunt-contrib-concat grunt-contrib-jst    grunt-contrib-watch  include-all          sails-disk
     grunt-contrib-clean  grunt-contrib-copy   grunt-contrib-less   grunt-sails-linker   rc                   sails-mongo
     
-   #### 3. Configuration
+   #### 3 . Configuration
    In config/connections.js, we define the mongo connection and use MONGO_URL environment variable to pass the mongo connection string.
 
     module.exports.connections = {
@@ -377,7 +377,7 @@ In config/model.js, we make sure the mongo connection defined above is the one u
     };
 Those changes enable to provide a different MONGO_URL very easily as it's defined in the environment.
 
-#### 4. External services
+#### 4 . External services
 Handle external services as external resources of the application.
 
 Examples:
@@ -388,7 +388,7 @@ Examples:
 
 This ensure the application is loosely coupled with the services so it can easily switch provider or instance if needed
 
-#### 5 - Build / Release / Run
+#### 5 . Build / Release / Run
 We'll use Docker in the whole development pipeline. We will start by adding a Dockerfile that will help define the build phase (during which the dependencies are compiled in node-modules folder)
 
     FROM node:4.4.5
