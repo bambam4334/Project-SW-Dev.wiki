@@ -504,3 +504,100 @@ REDIS_HOST needs to be added to the docker-compose file as the new release will 
     volumes:
       mongo-data:
       redis-data:
+
+#### 7 . Port binding
+* Docker already handles that for us, as we can see in the docker-compose file. The app container exposes port 80 internally and the host maps it against its port 8000.
+
+      version: '3'
+      services:
+        mongo:
+          image: mongo:3.2
+          volumes:
+            - mongo-data:/data/db
+          expose:
+            - "27017"
+        kv:
+          image: redis:alpine
+          volumes:
+            - redis-data:/data
+          expose:
+            - "6379"
+        app:
+          image: message-app:v0.2 # New version taking into account REDIS_URL
+          ports:
+            - "8000:80"     // app service is exposed on the port 8000 of the host
+          links:
+            - mongo
+          depends_on:
+            - mongo
+          environment:
+            - MONGO_URL=mongodb://mongo/messageApp
+            - REDIS_URL=redis
+        volumes:
+          mongo-data:
+          redis-data:
+
+	If several instances of the app services needs to be deployed, the configuration above cannot be used as a given port on the host cannot map several ports in the containers.
+
+	In this case, we can use a load balancer to which the host will map a port. The load balancer will then be in charge to balance the traffic on the different instances of the services.
+   
+   
+   #### 8 . Concurrency
+   Horizontal scalability with the processes model.
+
+The app can be seen as a set of processes of different types
+
+- web server
+- worker
+- cron
+
+Each process needs to be able to scale horizontally, it can have its own internal multiplexing.
+   
+
+
+ #### 9 . Disposability
+ Below is an example of how Kafka (and zookeeper) could be added to our docker-compose file. Of course, this means the application has been slightly changed to be able to write and read to/from Kafka.
+
+      #Kafka message broker
+      zookeeper:
+        image: wurstmeister/zookeeper
+        ports:
+          - "2181:2181"
+      kafka:
+        image: wurstmeister/kafka
+        ports:
+          - "9092:9092"
+        links:
+          - zookeeper:zk
+        environment:
+          KAFKA_ADVERTISED_HOST_NAME: 192.168.99.100
+          KAFKA_CREATE_TOPICS: "DATA:1:1"
+        volumes:
+          - /var/run/docker.sock:/var/run/docker.sock
+
+ #### 10 . Dev / Prod parity
+ 
+The docker-compose file we built so far can be ran on the local machine or on any Docker Host. So Docker really shines at this level as it handles everything for us.
+
+The exact same application can run on each environment.
+
+
+ #### 11 . Logs
+ In order to centralize the logs, we can add a log service in our docker-compose file. The API token (provided by logentries) needs to be added to the service.
+
+As we can see in the volume section, the Docker socket needs to be mounted so logentries container can retrieve each logs emitted by the running containers and send them to logentries external service.
+
+    log:
+      command: '-t XXXXXX-XXXXX-XXXXX-XXXXX'
+      image: 'logentries/docker-logentries’
+      restart: always
+      volumes:
+        - '/var/run/docker.sock:/var/run/docker.sock'
+
+ #### 12 . Admin processes
+ In the docker-compose file we could define an admin service that is ran at the same time as the application and in which we could 
+ 
+ 	jump docker exec -ti ADMIN_CONTAINER_ID bash 
+    
+   to execute some admin tasks. The container is able to access all the other containers of the application (provided it belongs to the same networks)
+  
