@@ -209,3 +209,87 @@ There is a couple of prerequisite to build this application
        }
       ]
 
+
+
+## 12 Factor Application
+
+- ปัจจุบันแอปพลิเคชันจำนวนมากใช้บริการในระบบคลาวด์ บนโครงสร้างพื้นฐานของผู้ให้บริการระบบคลาวด์ เช่น Amazon AWS, Google Compute Engine, DigitalOcean, Rackspace, OVH เป็นต้น
+
+		Heroku คือ PaaS ที่อาศัย Amazon AWS และทำให้การปรับใช้แอปพลิเคชันทำได้ง่ายเหมือนกับ git push heroku master 
+    
+## Organisation of this lab
+ - เริ่มต้นด้วยการสร้างแอปพลิเคชัน Node.js เป็น HTTP Rest API exposing CRUD (Create / Read / Update / Delete)
+
+| Commit Type  | Pattern  | Description  |
+| ------------- | ------------- |  ------------- | 
+| GET | /message  | list all message |
+| POST | /message  | get message with ID |
+| PUT | /message/ID  | modify message with ID |
+| DELETE | /message/ID | delete message with ID |
+
+## Build the application
+
+There is a couple of prerequisite to build this application
+* Node.js 4.4.5 (LTS)
+* mongo 3.2
+
+## Routes exposed
+| Commit Type  | Pattern  | Description  |
+| ------------- | ------------- |  ------------- | 
+| GET | /message  | list all message |
+| POST | /message  | get message with ID |
+| PUT | /message/ID  | modify message with ID |
+| DELETE | /message/ID | delete message with ID |
+
+## Setup
+* Install Sails.js (it's to Node.js what RoR is to Ruby): sudo npm install sails -g
+* Create the application: sails new messageApp && cd messageApp
+* Create the message api: sails generate api message
+* Launch the application: sails lift
+
+## First tests
+
+* Create new messages
+
+		curl -XPOST http://localhost:1337/message?text=hello
+		curl -XPOST http://localhost:1337/message?text=hola
+
+
+* Get list of messages
+
+      curl http://localhost:1337/message
+		[
+       {
+         "text": "hello",
+         "createdAt": "2015-11-08T13:15:15.363Z",
+         "updatedAt": "2015-11-08T13:15:15.363Z",
+         "id": "5638b363c5cd0825511690bd"
+       },
+       {
+         "text": "hola",
+         "createdAt": "2015-11-08T13:15:45.774Z",
+         "updatedAt": "2015-11-08T13:15:45.774Z",
+         "id": "5638b381c5cd0825511690be"
+       }
+      	]
+      
+* Modify a message
+
+		curl -XPUT http://localhost:1337/message/5638b363c5cd0825511690bd?text=hey
+
+* Delete a message
+
+		curl -XDELETE http://localhost:1337/message/5638b381c5cd0825511690be
+
+* Get updates list of messages
+
+		curl http://localhost:1337/message
+
+      [
+       {
+         "text": "hey",
+         "createdAt": "2015-11-08T13:15:15.363Z",
+         "updatedAt": "2015-11-08T13:19:40.179Z",
+         "id": "5638b363c5cd0825511690bd"
+       }
+      ]
