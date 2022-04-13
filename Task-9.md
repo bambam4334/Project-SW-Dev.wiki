@@ -1,7 +1,7 @@
 ## OWASP Docker Top 10
 
 
-* OWASP Docker Top 10 เป็นแนวทางในการวางแผนและสร้าง container ด้วย Docker อย่างปลอดภัย การควบคุมความปลอดภัยจะมีตั้งแต่การควบคุมความปลอดภัยพื้นฐานไปจนถึงการควบคุมขั้นสูง ขึ้นอยู่กับข้อกำหนดด้านความปลอดภัยของผู้ใช้*
+* OWASP Docker Top 10 เป็นแนวทางในการวางแผนและสร้าง container ด้วย Docker อย่างปลอดภัย การควบคุมความปลอดภัยจะมีตั้งแต่การควบคุมความปลอดภัยพื้นฐานไปจนถึงการควบคุมขั้นสูง ขึ้นอยู่กับข้อกำหนดด้านความปลอดภัยของผู้ใช้
 
 ## Description
 * ระบบนี้มีไว้สำหรับ Developer, Auditor, Architect, System และ Network engineer โดยระบบนี้จะช่วยรักษาความปลอดภัยให้กับผู้ใช้
@@ -105,4 +105,23 @@
 <img src="https://miro.medium.com/max/1400/0*brrrBGDZ9FT0Rko7.png" width="650" height="300"/>
 
 12. ADMIN PROCESSES - การแยกชุดคำสั่งที่ใช้ทำงานระดับ Server Admin  ออกจาก Application ของเรา
+
+
+
+## 12 Factor Application
+
+- ปัจจุบันแอปพลิเคชันจำนวนมากใช้บริการในระบบคลาวด์ บนโครงสร้างพื้นฐานของผู้ให้บริการระบบคลาวด์ เช่น Amazon AWS, Google Compute Engine, DigitalOcean, Rackspace, OVH เป็นต้น
+
+		Heroku คือ PaaS ที่อาศัย Amazon AWS และทำให้การปรับใช้แอปพลิเคชันทำได้ง่ายเหมือนกับ git push heroku master 
+    
+## Organisation of this lab
+ - เริ่มต้นด้วยการสร้างแอปพลิเคชัน Node.js เป็น HTTP Rest API exposing CRUD (Create / Read / Update / Delete)
+
+| Commit Type  | Pattern  | Description  |
+| ------------- | ------------- |  ------------- | 
+| GET | /message  | list all message |
+| POST | /message  | get message with ID |
+| PUT | /message/ID  | modify message with ID |
+| DELETE | /message/ID | delete message with ID |
+
 
