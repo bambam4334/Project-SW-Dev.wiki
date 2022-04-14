@@ -6,7 +6,7 @@
 
 * [our new feature](https://github.com/bambam4334/Project-SW-Dev/wiki/New-Feature) 
 
-### OWASP Docker Top 10
+## OWASP Docker Top 10
 
 
 * OWASP Docker Top 10 เป็นแนวทางในการวางแผนและสร้าง container ด้วย Docker อย่างปลอดภัย การควบคุมความปลอดภัยจะมีตั้งแต่การควบคุมความปลอดภัยพื้นฐานไปจนถึงการควบคุมขั้นสูง ขึ้นอยู่กับข้อกำหนดด้านความปลอดภัยของผู้ใช้
@@ -64,7 +64,7 @@
 	คือ container ส่วนใหญ่ไม่ต้องการเขียนข้อมูลหรือ mount ไปยัง file system ดังนั้นกำหนดให้ container ทำงานแบบ read-only ก็พอ ช่วยทำให้มีความปลอดภัยมากขึ้น
 * #### D10 Logging 
 	คือ ทุก ๆ container, host และเครื่องมือในการ deploy ไม่ว่าจะเกิดเหตุการณ์ใด ๆ ก็ตามจะต้องถูกบันทึกไว้เสมอ เพื่อให้สามารถพิสูจน์การทำงานและตัวตนได้ โดย log ไม่ได้เขียนไว้ใน container แนะนำให้เก็บแบบ remote หรือพวก centralize log ไป
-### 12-factor with Docker
+## 12-factor with Docker
 คือ ตัวช่วยเพื่อให้เราทราบว่าจะทำ Application Software เพื่อให้บริการผ่านอินเทอร์เน็ต อย่างไร หรือ ทำงานร่วมกับ Cloud อย่างไร ให้มีประสิทธิภาพ
 
 
