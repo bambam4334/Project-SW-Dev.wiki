@@ -1,9 +1,9 @@
-## OWASP Docker Top 10
+### OWASP Docker Top 10
 
 
 * OWASP Docker Top 10 เป็นแนวทางในการวางแผนและสร้าง container ด้วย Docker อย่างปลอดภัย การควบคุมความปลอดภัยจะมีตั้งแต่การควบคุมความปลอดภัยพื้นฐานไปจนถึงการควบคุมขั้นสูง ขึ้นอยู่กับข้อกำหนดด้านความปลอดภัยของผู้ใช้
 
-## Description
+### Description
 * ระบบนี้มีไว้สำหรับ Developer, Auditor, Architect, System และ Network engineer โดยระบบนี้จะช่วยรักษาความปลอดภัยให้กับผู้ใช้
 
 * ใน  OWASP Docker Top 10 นั้น เราจำเป็นต้องรู้ว่า การนำ Container มาใช้งานจะกระทบกับระบบของเราหลายส่วน ดังนี้ 
@@ -18,10 +18,10 @@
 * ความปลอดภัยใน Docker นั้นเคยถูกเข้าใจผิดอยู่บ่อยครั้ง  ดังนั้น ก่อนที่จะรู้จัก OWASP Docker Top 10 ควรที่จะจำลอง Treads ขึ้นมาเพื่อทดลองดูก่อน จะช่วยให้ผู้ใช้เข้าใจผลกระทบด้านความปลอดภัยมากขึ้น และยังช่วยให้ผู้ใช้สามารถจัดลำดับความสำคัญของงานได้อีกด้วย
 
 
-## Licencing
+### Licencing
 * The Docker OWASP Top 10 ได้รับอนุญาตภายใต้ CC BY-NC-SA 4.0 และมี ใบอนุญาต Creative Commons Attribution-ShareAlike 4.0
 
-## Roadmap
+### Roadmap
 
 * Publish and work on a first draft of the documentation
 * Complete this first draft
@@ -32,31 +32,31 @@
 * Go from Draft to Release
 * Being promoted from an Incubator Project to a Lab Project
 
-## OWASP Docker Top 10 
-* ### D1 Secure User Mapping 
+### OWASP Docker Top 10 
+* #### D1 Secure User Mapping 
 	คือ application ใน container ไม่ควร run ด้วย root
     
-* ### D2 Patch Management Strategy 
+* #### D2 Patch Management Strategy 
 	ไม่ว่าจะเป็นเครื่อง host, base image และเครื่องมือในการจัดการ container อะไรมักจะมี security bug เสมอ ดังนั้นจำเป็นต้องมีการจัดการเรื่องของการทำ patching แบบปกติและฉุกเฉินไว้ด้วย
     
-* ### D3 Network Separation and Firewalling 
+* #### D3 Network Separation and Firewalling 
 	คือ การออกแบบ network ของระบบสำคัญมาก ๆ ทั้ง network ของเครื่องมือในการจัดการ ทั้ง network ของ container ต่าง ๆ ว่า container ใดจะเข้าถึงได้จากภายในเท่านั้นหรือภายนอกเท่านั้น
-* ### D4 Secure Defaults and Hardening 
+* #### D4 Secure Defaults and Hardening 
 	คือ การทำให้แน่ใจว่ามีเพียงสิ่งที่เราต้องการใช้งานเท่านั้นที่ถูกติดตั้งและทำงานอยู่ ไม่ว่าจะเป็นที่ host, container และเครื่องมือในการจัดการ
-* ### D5 Maintain Security Contexts 
+* #### D5 Maintain Security Contexts 
 	คือ การแยกการทำงานของแต่ละส่วนงานให้อยู่ต่างเครื่องกัน เช่น frontend กับ backend เป็นต้น เพื่อให้สามารถจัดการความปลอดภัยแยกกัน ซึ่งช่วยลดความผิดพลาดได้ดีขึ้น
-* ### D6 Protect Secrets 
+* #### D6 Protect Secrets 
 	คือ การจัดการพวก secret ต่าง ๆ ให้ดีทั้ง password, token และ private key เป็นต้น
-* ### D7 Resource Protection 
+* #### D7 Resource Protection 
 	คือ การจัดการใช้งาน resource ของแต่ละ container ให้อยู่ในขอบเขตที่กำหนดเสมอ (limit resources) ทั้ง CPU, Memeory, Disk และ Network เพื่อไม่ให้ไปกระทบต่อการทำงานของ container อื่น ๆ
     
-* ### D8 Container Image Integrity and Origin 
+* #### D8 Container Image Integrity and Origin 
 	คือ การจัดการ Image ที่ปลอดภัย ว่าจะไม่ถูกเปลี่ยนแปลงตั้งแต่ต้นจนถึงการ deploy
-* ### D9 Follow Immutable Paradigm 
+* #### D9 Follow Immutable Paradigm 
 	คือ container ส่วนใหญ่ไม่ต้องการเขียนข้อมูลหรือ mount ไปยัง file system ดังนั้นกำหนดให้ container ทำงานแบบ read-only ก็พอ ช่วยทำให้มีความปลอดภัยมากขึ้น
-* ### D10 Logging 
+* #### D10 Logging 
 	คือ ทุก ๆ container, host และเครื่องมือในการ deploy ไม่ว่าจะเกิดเหตุการณ์ใด ๆ ก็ตามจะต้องถูกบันทึกไว้เสมอ เพื่อให้สามารถพิสูจน์การทำงานและตัวตนได้ โดย log ไม่ได้เขียนไว้ใน container แนะนำให้เก็บแบบ remote หรือพวก centralize log ไป
-## 12-factor with Docker
+### 12-factor with Docker
 คือ ตัวช่วยเพื่อให้เราทราบว่าจะทำ Application Software เพื่อให้บริการผ่านอินเทอร์เน็ต อย่างไร หรือ ทำงานร่วมกับ Cloud อย่างไร ให้มีประสิทธิภาพ
 
 
@@ -108,13 +108,13 @@
 
 
 
-## 12 Factor Application
+### 12 Factor Application
 
 - ปัจจุบันแอปพลิเคชันจำนวนมากใช้บริการในระบบคลาวด์ บนโครงสร้างพื้นฐานของผู้ให้บริการระบบคลาวด์ เช่น Amazon AWS, Google Compute Engine, DigitalOcean, Rackspace, OVH เป็นต้น
 
 		Heroku คือ PaaS ที่อาศัย Amazon AWS และทำให้การปรับใช้แอปพลิเคชันทำได้ง่ายเหมือนกับ git push heroku master 
     
-## Organisation of this lab
+### Organisation of this lab
  - เริ่มต้นด้วยการสร้างแอปพลิเคชัน Node.js เป็น HTTP Rest API exposing CRUD (Create / Read / Update / Delete)
 
 | Commit Type  | Pattern  | Description  |
@@ -126,13 +126,13 @@
 
 
 
-## 12 Factor Application
+### 12 Factor Application
 
 - ปัจจุบันแอปพลิเคชันจำนวนมากใช้บริการในระบบคลาวด์ บนโครงสร้างพื้นฐานของผู้ให้บริการระบบคลาวด์ เช่น Amazon AWS, Google Compute Engine, DigitalOcean, Rackspace, OVH เป็นต้น
 
 		Heroku คือ PaaS ที่อาศัย Amazon AWS และทำให้การปรับใช้แอปพลิเคชันทำได้ง่ายเหมือนกับ git push heroku master 
     
-## Organisation of this lab
+### Organisation of this lab
  - เริ่มต้นด้วยการสร้างแอปพลิเคชัน Node.js เป็น HTTP Rest API exposing CRUD (Create / Read / Update / Delete)
 
 | Commit Type  | Pattern  | Description  |
@@ -142,13 +142,13 @@
 | PUT | /message/ID  | modify message with ID |
 | DELETE | /message/ID | delete message with ID |
 
-## Build the application
+### Build the application
 
 There is a couple of prerequisite to build this application
 * Node.js 4.4.5 (LTS)
 * mongo 3.2
 
-## Routes exposed
+### Routes exposed
 | Commit Type  | Pattern  | Description  |
 | ------------- | ------------- |  ------------- | 
 | GET | /message  | list all message |
@@ -156,13 +156,13 @@ There is a couple of prerequisite to build this application
 | PUT | /message/ID  | modify message with ID |
 | DELETE | /message/ID | delete message with ID |
 
-## Setup
+### Setup
 * Install Sails.js (it's to Node.js what RoR is to Ruby): sudo npm install sails -g
 * Create the application: sails new messageApp && cd messageApp
 * Create the message api: sails generate api message
 * Launch the application: sails lift
 
-## First tests
+### First tests
 
 * Create new messages
 
@@ -211,13 +211,13 @@ There is a couple of prerequisite to build this application
 
 
 
-## 12 Factor Application
+### 12 Factor Application
 
 - ปัจจุบันแอปพลิเคชันจำนวนมากใช้บริการในระบบคลาวด์ บนโครงสร้างพื้นฐานของผู้ให้บริการระบบคลาวด์ เช่น Amazon AWS, Google Compute Engine, DigitalOcean, Rackspace, OVH เป็นต้น
 
 		Heroku คือ PaaS ที่อาศัย Amazon AWS และทำให้การปรับใช้แอปพลิเคชันทำได้ง่ายเหมือนกับ git push heroku master 
     
-## Organisation of this lab
+### Organisation of this lab
  - เริ่มต้นด้วยการสร้างแอปพลิเคชัน Node.js เป็น HTTP Rest API exposing CRUD (Create / Read / Update / Delete)
 
 | Commit Type  | Pattern  | Description  |
@@ -227,13 +227,13 @@ There is a couple of prerequisite to build this application
 | PUT | /message/ID  | modify message with ID |
 | DELETE | /message/ID | delete message with ID |
 
-## Build the application
+### Build the application
 
 There is a couple of prerequisite to build this application
 * Node.js 4.4.5 (LTS)
 * mongo 3.2
 
-## Routes exposed
+### Routes exposed
 | Commit Type  | Pattern  | Description  |
 | ------------- | ------------- |  ------------- | 
 | GET | /message  | list all message |
@@ -241,13 +241,13 @@ There is a couple of prerequisite to build this application
 | PUT | /message/ID  | modify message with ID |
 | DELETE | /message/ID | delete message with ID |
 
-## Setup
+### Setup
 * Install Sails.js (it's to Node.js what RoR is to Ruby): sudo npm install sails -g
 * Create the application: sails new messageApp && cd messageApp
 * Create the message api: sails generate api message
 * Launch the application: sails lift
 
-## First tests
+### First tests
 
 * Create new messages
 
@@ -293,7 +293,7 @@ There is a couple of prerequisite to build this application
          "id": "5638b363c5cd0825511690bd"
        }
       ]
-#### 1 . Codebase
+##### 1 . Codebase
 - Create a repo on Github
 - Put the code under git
 		
@@ -304,7 +304,7 @@ There is a couple of prerequisite to build this application
 		$ git remote add origin git@github.com:GITUSER/messageApp.git
 		$ git push origin master
         
-#### 2 . Dependencies
+##### 2 . Dependencies
 
 Declaration are done in package.json file.
 
