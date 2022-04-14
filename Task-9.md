@@ -1,3 +1,11 @@
+### Update Pipeline
+- [Frontend](http://128.199.188.21:8080/job/team-12-frontend/) (team-12-frontend)
+- [Backend](http://128.199.188.21:8080/job/team-14-backend/) (team-12-backend)
+
+### New Feature 
+
+* [our new feature](https://github.com/bambam4334/Project-SW-Dev/wiki/New-Feature) 
+
 ### OWASP Docker Top 10
 
 
