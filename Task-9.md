@@ -1,8 +1,8 @@
-### Update Pipeline
+## Update Pipeline
 - [Frontend](http://128.199.188.21:8080/job/team-12-frontend/) (team-12-frontend)
 - [Backend](http://128.199.188.21:8080/job/team-14-backend/) (team-12-backend)
 
-### New Feature 
+## New Feature 
 
 * [our new feature](https://github.com/bambam4334/Project-SW-Dev/wiki/New-Feature) 
 
@@ -609,3 +609,7 @@ As we can see in the volume section, the Docker socket needs to be mounted so lo
     
    to execute some admin tasks. The container is able to access all the other containers of the application (provided it belongs to the same networks)
   
+## ข้อมูลการทำงานของทีม
+* สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้ (2022/04/11 - 2022/04/17)
+
+* ข้อมูลของ stat จาก wiki และ code
