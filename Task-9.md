@@ -5,7 +5,9 @@
 ## New Feature 
 
 * [our new feature](https://github.com/bambam4334/Project-SW-Dev/wiki/New-Feature) 
-
+## Deploy ไปยังเครื่อง Server ด้วย Docker หรือ Docker compose ที่กำหนดให้
+- Frontend - http://159.65.12.177:2515/
+- Backend - http://159.223.45.216:2515/
 ## OWASP Docker Top 10
 
 
