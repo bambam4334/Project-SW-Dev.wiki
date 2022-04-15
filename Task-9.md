@@ -136,21 +136,7 @@
 
 
 
-### 12 Factor Application
 
-- ปัจจุบันแอปพลิเคชันจำนวนมากใช้บริการในระบบคลาวด์ บนโครงสร้างพื้นฐานของผู้ให้บริการระบบคลาวด์ เช่น Amazon AWS, Google Compute Engine, DigitalOcean, Rackspace, OVH เป็นต้น
-
-		Heroku คือ PaaS ที่อาศัย Amazon AWS และทำให้การปรับใช้แอปพลิเคชันทำได้ง่ายเหมือนกับ git push heroku master 
-    
-### Organisation of this lab
- - เริ่มต้นด้วยการสร้างแอปพลิเคชัน Node.js เป็น HTTP Rest API exposing CRUD (Create / Read / Update / Delete)
-
-| Commit Type  | Pattern  | Description  |
-| ------------- | ------------- |  ------------- | 
-| GET | /message  | list all message |
-| POST | /message  | get message with ID |
-| PUT | /message/ID  | modify message with ID |
-| DELETE | /message/ID | delete message with ID |
 
 ### Build the application
 
@@ -221,21 +207,6 @@ There is a couple of prerequisite to build this application
 
 
 
-### 12 Factor Application
-
-- ปัจจุบันแอปพลิเคชันจำนวนมากใช้บริการในระบบคลาวด์ บนโครงสร้างพื้นฐานของผู้ให้บริการระบบคลาวด์ เช่น Amazon AWS, Google Compute Engine, DigitalOcean, Rackspace, OVH เป็นต้น
-
-		Heroku คือ PaaS ที่อาศัย Amazon AWS และทำให้การปรับใช้แอปพลิเคชันทำได้ง่ายเหมือนกับ git push heroku master 
-    
-### Organisation of this lab
- - เริ่มต้นด้วยการสร้างแอปพลิเคชัน Node.js เป็น HTTP Rest API exposing CRUD (Create / Read / Update / Delete)
-
-| Commit Type  | Pattern  | Description  |
-| ------------- | ------------- |  ------------- | 
-| GET | /message  | list all message |
-| POST | /message  | get message with ID |
-| PUT | /message/ID  | modify message with ID |
-| DELETE | /message/ID | delete message with ID |
 
 ### Build the application
 
