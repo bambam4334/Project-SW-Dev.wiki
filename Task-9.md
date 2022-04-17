@@ -518,7 +518,8 @@ As we can see in the volume section, the Docker socket needs to be mounted so lo
 
 | Date  | Build | Build Success  | Build Failure |
 | :-------------: | :-------------: |  :-------------: | :------------: | 
-|2022/04/17|10|1|4|
+|2022/04/15|13|1|12|
+|2022/04/17|52|4|48|
 
 * ข้อมูลของ stat จาก wiki และ code
 ## Line Change and Commit Wiki
