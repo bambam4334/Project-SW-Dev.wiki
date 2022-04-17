@@ -1,1 +1,32 @@
-test
+## Star Point for Discount
+เป็นการใช้คะแนนเพื่อแลกส่วนลดในการเช่าหนังสือ E-Book
+
+### Deployment
+ * [Heroku]() (ปามมาใส่)
+ 
+
+### User Flow
+
+<img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/User%20Flow.png" data-canonical-src="https://i.ibb.co/C2qGMry/1.jpg" width="600" height="150"/>
+#### User Flow Detail 
+ผู้ใช้งานเข้าไปดูหนัสือที่ Main Page หลังจากนั้นทำการเลือกหนังสือที่ต้องการและไปชำระเงินต่อที่หน้า Payment
+
+
+### UI Flow
+
+<img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/Ui%20Flow.png" data-canonical-src="https://i.ibb.co/C2qGMry/1.jpg" width="600" height="200"/>
+
+#### UI Flow Detail
+
+1. ผู้ใช้งานทำการเลือกหนังสือที่ต้องการใส่ลงในตะกร้า
+2. เมื่อผู้ใช้ทำการเลือกหนังสือเรียบร้อยแล้ว เมื่อกด icon ขวาบนสีฟ้าจะเข้าไปที่หน้าชำระเงิน
+3. ผู้ใช้ทำการกดเลือกช่องทางการชำระงินแล้วทำการชำระเงิน 
+
+
+### Acceptance test
+
+| Case No.  | Case Name | Case description  | click("ใช้ดาวในคำสั่งซื้อนี้") | Expected result | Test result | 
+| ------------- | ------------- |  ------------- | ------------ | ------------ | ------------ | 
+| 1 | Use Star point for discount success  | สามารถใช้ดาวเป็นส่วนลดได้สำเร็จ  | ปุ่มสามารถใช้งานได้ | สามารถใช้ดาวเป็นส่วนลดได้ |สามารถชำระโดยใช้ส่วนลดสำเร็จ |  
+| 2 |Use Star point for discount failed | ไม่สามารถใช้ส่วนลดได้เนื่องจากไม่มีจำนวนดาวในการลดราคา | ปุ่มไม่สามารถใช้งานได้ | สามารถใช้ดาวเป็นส่วนลดได้ | สามารถชำระโดยใช้ส่วนลดไม่สำเร็จ |
+### Frontend
