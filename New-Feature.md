@@ -32,11 +32,14 @@
 
 ### Frontend
 
-<img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/Frontend.png" data-canonical-src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/Frontend.png" width="600" height="250"/>
+<img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/Screen%20Shot%202565-02-05%20at%2012.39.06.png" width="600" height="310"/>
 
-Design - ใช้ Axure RP 10 ในการออกแบบตัวของเว็บไซต์
-Use - ใช้ Vue.js, Node.js ในการเขียน
-Test - ใช้ Acceptance Test ในการตรวจสอบ
+<img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/Screen%20Shot%202565-02-04%20at%2023.50.54.png" width="600" height="310"/>
+
+
+Design - ใช้ Axure RP 10 ในการออกแบบตัวของเว็บไซต์ <br>
+Use - ใช้ Vue.js, Node.js ในการเขียน <br>
+Test - ใช้ Acceptance Test ในการตรวจสอบ <br>
 Deploy - deploy งานลงใน Heroku
 
 ### Backend
