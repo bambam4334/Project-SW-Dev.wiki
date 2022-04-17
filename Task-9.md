@@ -524,12 +524,12 @@ As we can see in the volume section, the Docker socket needs to be mounted so lo
 ## Line Change and Commit Wiki
 | Case No.  | Name | Line Change (%)  | No. of Commit (%) |
 | :-------------: | :-------------: |  :-------------: | :------------: | 
-| 1 |bambam4334| 538    (18%) |82     (28%)|
-| 2 |Phuwadech153| 410    (13%) |27     (9%)| 
-| 3 |aynipus|397    (13%)|63     (21%)|
-| 4 |pateerapat |651    (21%)|25     (8%)|
+| 1 |bambam4334| 895    (21%) |107     (31%)|
+| 2 |Phuwadech153| 714    (17%) |31     (9%)| 
+| 3 |aynipus|860    (20%)|77     (22%)|
+| 4 |pateerapat |720    (17%)|31     (9%)|
 | 5 |Supisaraporn |557    (18%)|43     (14%)|
-| 6 |TheonlyEuro |491    (16%)|57     (19%)|
+| 6 |TheonlyEuro |524    (12%)|61     (17%)|
 
 ## Line Change and Commit Code
 | Case No.  | Name | Line Change (%)  | No. of Commit (%) |
