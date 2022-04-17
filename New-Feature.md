@@ -8,8 +8,9 @@
 ### User Flow
 
 <img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/User%20Flow.png" data-canonical-src="https://i.ibb.co/C2qGMry/1.jpg" width="600" height="150"/>
-#### User Flow Detail 
-ผู้ใช้งานเข้าไปดูหนัสือที่ Main Page หลังจากนั้นทำการเลือกหนังสือที่ต้องการและไปชำระเงินต่อที่หน้า Payment
+
+### User Flow Detail 
+ผู้ใช้งานเข้าไปดูหนังสือที่ Main Page หลังจากนั้นทำการเลือกหนังสือที่ต้องการและไปชำระเงินต่อที่หน้า Payment
 
 
 ### UI Flow
