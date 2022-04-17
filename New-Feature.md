@@ -14,13 +14,18 @@
 
 ### UI Flow
 
-<img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/Ui%20Flow.png" data-canonical-src="https://i.ibb.co/C2qGMry/1.jpg" width="600" height="200"/>
+
+
+<img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/1.jpg" data-canonical-src="https://i.ibb.co/C2qGMry/1.jpg" width="500" height="300"/>
+
+<img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/2.jpg" data-canonical-src="https://i.ibb.co/C2qGMry/1.jpg" width="500" height="300"/>
 
 #### UI Flow Detail
 
 1. ผู้ใช้งานทำการเลือกหนังสือที่ต้องการใส่ลงในตะกร้า
 2. เมื่อผู้ใช้ทำการเลือกหนังสือเรียบร้อยแล้ว เมื่อกด icon ขวาบนสีฟ้าจะเข้าไปที่หน้าชำระเงิน
-3. ผู้ใช้ทำการกดเลือกช่องทางการชำระงินแล้วทำการชำระเงิน 
+3. ผู้ใช้ทำการกดเลือกช่องทางการชำระเงิน
+4. ผู้ใช้งานทำการชำระเงิน 
 
 
 ### Acceptance test
