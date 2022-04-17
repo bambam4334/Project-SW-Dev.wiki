@@ -532,12 +532,22 @@ As we can see in the volume section, the Docker socket needs to be mounted so lo
 | 5 |Supisaraporn |557    (18%)|43     (14%)|
 | 6 |TheonlyEuro |524    (12%)|61     (17%)|
 
-## Line Change and Commit Code
+## Line Change and Commit Code Before
+| Case No.  | Name | Line Change (%)  | No. of Commit (%) |
+| :-------------: | :-------------: |  :-------------: | :------------: | 
+| 1 |bambam4334| 6244    (26%) |36     (63%)|
+| 2 |Phuwadech153| 0    (0%) |0     (0%)| 
+| 3 |aynipus|0    (0%)|0     (0%)|
+| 4 |pateerapat |15742    (65%)|12     (21%)|
+| 5 |Supisaraporn |1039    (4%)|7    (12%)|
+| 6 |TheonlyEuro |1174    (5%)|2     (4%)|
+
+## Line Change and Commit Code After
 | Case No.  | Name | Line Change (%)  | No. of Commit (%) |
 | :-------------: | :-------------: |  :-------------: | :------------: | 
 | 1 |bambam4334| 7350    (20%) |40     (57%)|
 | 2 |Phuwadech153| 163    (1%) |1     (1%)| 
 | 3 |aynipus|237    (1%)|2     (3%)|
-| 4 |pateerapat |21695    (72%)|15     (21%)|
+| 4 |pateerapat |21695    (71%)|15     (21%)|
 | 5 |Supisaraporn |1135    (3%)|9     (13%)|
 | 6 |TheonlyEuro |1205    (3%)|3     (4%)|
