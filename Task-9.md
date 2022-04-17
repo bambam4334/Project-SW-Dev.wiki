@@ -514,5 +514,29 @@ As we can see in the volume section, the Docker socket needs to be mounted so lo
   
 ## ข้อมูลการทำงานของทีม
 * สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้ (2022/04/11 - 2022/04/17)
+## Build 
+
+| Date  | Build | Build Success  | Build Failure |
+| :-------------: | :-------------: |  :-------------: | :------------: | 
+|2022/04/10|0|0|0|
 
 * ข้อมูลของ stat จาก wiki และ code
+## Line Change and Commit Wiki
+| Case No.  | Name | Line Change (%)  | No. of Commit (%) |
+| :-------------: | :-------------: |  :-------------: | :------------: | 
+| 1 |bambam4334| 538    (18%) |82     (28%)|
+| 2 |Phuwadech153| 410    (13%) |27     (9%)| 
+| 3 |aynipus|397    (13%)|63     (21%)|
+| 4 |pateerapat |651    (21%)|25     (8%)|
+| 5 |Supisaraporn |557    (18%)|43     (14%)|
+| 6 |TheonlyEuro |491    (16%)|57     (19%)|
+
+## Line Change and Commit Code
+| Case No.  | Name | Line Change (%)  | No. of Commit (%) |
+| :-------------: | :-------------: |  :-------------: | :------------: | 
+| 1 |bambam4334| 7350    (20%) |40     (57%)|
+| 2 |Phuwadech153| 163    (1%) |1     (1%)| 
+| 3 |aynipus|237    (1%)|2     (3%)|
+| 4 |pateerapat |21695    (72%)|15     (21%)|
+| 5 |Supisaraporn |1135    (3%)|9     (13%)|
+| 6 |TheonlyEuro |1205    (3%)|3     (4%)|
