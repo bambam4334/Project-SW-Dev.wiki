@@ -1,8 +1,7 @@
 ## Star Point for Discount
 เป็นการใช้คะแนนเพื่อแลกส่วนลดในการเช่าหนังสือ E-Book
 
-### Deployment
- * [Heroku]() (ปามมาใส่)
+
  
 
 ### User Flow
@@ -34,6 +33,11 @@
 ### Frontend
 
 <img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/Frontend.png" data-canonical-src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/Frontend.png" width="600" height="250"/>
+
+Design - ใช้ Axure RP 10 ในการออกแบบตัวของเว็บไซต์
+Use - ใช้ Vue.js, Node.js ในการเขียน
+Test - ใช้ Acceptance Test ในการตรวจสอบ
+Deploy - deploy งานลงใน Heroku
 
 ### Backend
 
