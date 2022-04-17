@@ -30,3 +30,37 @@
 | ------------- | ------------- |  ------------- | ------------ | ------------ | ------------ | 
 | 1 | Use Star point for discount success  | สามารถใช้ดาวเป็นส่วนลดได้สำเร็จ  | ปุ่มสามารถใช้งานได้ | สามารถใช้ดาวเป็นส่วนลดได้ |สามารถชำระโดยใช้ส่วนลดสำเร็จ |  
 | 2 |Use Star point for discount failed | ไม่สามารถใช้ส่วนลดได้เนื่องจากไม่มีจำนวนดาวในการลดราคา | ปุ่มไม่สามารถใช้งานได้ | สามารถใช้ดาวเป็นส่วนลดได้ | สามารถชำระโดยใช้ส่วนลดไม่สำเร็จ |
+
+### Frontend
+
+<img src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/Frontend.png" data-canonical-src="https://raw.githubusercontent.com/bambam4334/Project-SW-Dev/main/Pic/star%20for%20discount/Frontend.png" width="600" height="250"/>
+
+### Backend
+
+#### API List
+    
+| Page  | API Name | 
+| :-------------: | ------------- |  
+|Main Page | getAllBooks |   
+| User Profile Page | getUserInfo |  
+| Reward Page |getUserPoint <br /> getAllRewardInfo <br /> addUserPoint <br /> removeUserPoint <br /> createHistoryInfo|  
+| Reward History Page | getHistoryInfo <br />  getRewardInfoById |  
+
+#### Main Page
+
+* getAllBooks
+   - Endpoint `GET /book`
+   - Response
+       
+         [
+          {
+			"id": "9786164471955",
+			"name": "RADIATION HOUSE VOL.1",
+			"price": "70.00",
+			"publisher": "Luckpim",
+			"author": ["Tomohiro Yokomaku", "Taishi Mori"],
+			"cover_img": "",
+			"synopsis": "",
+			"story": ""
+          }
+         ]
